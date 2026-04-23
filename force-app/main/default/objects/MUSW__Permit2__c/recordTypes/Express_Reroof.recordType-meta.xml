@@ -1,0 +1,2437 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Express_Reroof</fullName>
+    <active>true</active>
+    <label>Express Reroof</label>
+    <picklistValues>
+        <picklist>All_Required_Submissions_Uploaded__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Arterial_Street__c</picklist>
+        <values>
+            <fullName>10th Street %28Magnolia to Federation Drive%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2nd Street %28Livingstone Drive to the east City limit%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3rd Street %28710 Freeway off-ramp to Alamitos Avenue%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4th Street %28Alamitos Avenue to Appian Way%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6th Street %28710 Freeway off-ramp to Alamitos Avenue%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>7th Street</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Alamitos Avenue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Anaheim Street</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Artesia Boulevard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Atherton Street</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Atlantic Avenue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bellflower Boulevard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bloomfield Avenue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Broadway</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Carson Street</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cherry Avenue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Clark Avenue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Del Amo Boulevard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Harbor Scenic Drive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lakewood Boulevard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Livingston Drive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Long Beach Boulevard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Los Coyotes Diagonal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Magnolia Avenue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Norwalk Boulevard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ocean Boulevard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pacific Avenue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pacific Place</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Palo Verde Avenue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paramount Boulevard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pine Avenue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Redondo Avenue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Santa Fe Avenue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shoreline Drive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Street</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spring Street</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Studebaker Road</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wardlow Road</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Willow Street</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Building_on_Joined_Property_Line__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CEBO_Stage__c</picklist>
+        <values>
+            <fullName>Application</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inspection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Issuance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Review</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Changes_to_Hydraulics_or_Bracing__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Current_Use_Fire__c</picklist>
+        <values>
+            <fullName>Industrial</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Retail</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Department__c</picklist>
+        <values>
+            <fullName>BS - Express</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BS - Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Health - BS Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PW - OTC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PW - Standard</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Design_Approach__c</picklist>
+        <values>
+            <fullName>Performance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prescriptive</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Electrical__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>FCC_Code__c</picklist>
+        <values>
+            <fullName>101 Single-family dwelling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>102 Condo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>103 Duplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>104 Triplex or Four-plex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>105 Apartment %285 or more units%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>213 Hotel or Motel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>318 Amusement or Recreation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>319 Church</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>320 Industrial or Warehouse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>321 Garage or Carport %28private%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>322 Auto Repair%2C Gasoline%2C or Service Station</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>323 Hospital or Institutional</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>324 Bank%2C Office%2C or Professional Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>325 Public Works or Utility Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>326 School</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>327 Mercantile Building or Store</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>328 Other Non-Res%2E Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>329 Structure other than Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>434 Add%2FAlter Dwelling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>437 Add%2FAlter Commercial%2C Industrial%2C or Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>438 Add%2EAlter Garage or Carport</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>645 Demo Single Family Dwelling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>646 Demo Duplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>647 Demo Triplex or Four-plex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>648 Demo Apartment %285 or more units%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>649 Demo Non-Residential</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Grading_Type__c</picklist>
+        <values>
+            <fullName>Grading</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grubbing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stockpiling</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Health_Eligible__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Health_Program__c</picklist>
+        <values>
+            <fullName>Body Art Program</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cannabis Program</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Food Safety Program</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Quality Program</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Initial_Review_Completed__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Inside_Methane_Layer__c</picklist>
+        <values>
+            <fullName>N</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Y</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Inspections_Completed__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_Business_License_information_Valid__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_Completeness_review_True__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_Contractor_State_License_info_Valid__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_Planning_Initial_Review_Completed__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_Review_Fee_Paid__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_project_related_to_restaurant_etc__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_the_house_built_before_1978__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_this_project_related_to_Cannabis_Upda__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Construction_Type__c</picklist>
+        <values>
+            <fullName>I - Fire Resistive Non-Combustible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IA - Fire Resistive Non-Combustible %28High-rise%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IB - Fire Resistive Non-Combustible %28Mid-rise%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IIA - Protected Non-Combustible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IIB - Unprotected Non-Combustible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IIIA - Ordinary Protected Combustible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IIIB - Ordinary Unprotected Combustible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IV - Heavy Timber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VA - Protected Wood Frame</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VB - Unprotected Wood Frame</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Phase__c</picklist>
+        <values>
+            <fullName>Application</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Close Out</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initial Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inspection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Issuance</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__State__c</picklist>
+        <values>
+            <fullName>AB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AZ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CA</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>CO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ID</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ME</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ND</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NJ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ON</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>QC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TX</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>YT</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Status__c</picklist>
+        <values>
+            <fullName>Abandoned</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Denied</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expired</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Void</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Type2__c</picklist>
+        <values>
+            <fullName>Express Reroof</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Type__c</picklist>
+        <values>
+            <fullName>Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electrical</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Heater Replacement</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Use_Class__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Use_Group__c</picklist>
+        <values>
+            <fullName>A-1 Assembly%2C theaters%2C with stage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>A-1 Assembly%2C theaters%2C without stage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>A-2 Assembly%2C nightclubs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>A-2 Assembly%2C restaurants%2C bars%2C banquet halls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>A-3 Assembly%2C churches</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>A-3 Assembly%2C general%2C community halls%2C libraries%2C museums</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>A-4 Assembly%2C arenas</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>B Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>E Educational</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>F-1 Factory and industrial%2C moderate hazard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>F-2 Factory and industrial%2C low hazard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>H-1 High Hazard%2C explosives</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>H-5 HPM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>H234 High Hazard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>I-1 Institutional%2C supervised environment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>I-2 Institutional%2C hospitals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>I-2 Institutional%2C nursing homes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>I-3 Institutional%2C restrained</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>I-4 Institutional%2C day care facilities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>M Mercantile</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>R-1 Residential%2C hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>R-2 Residential%2C multiple family</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>R-3 Residential%2C one- and two-family</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>R-4 Residential%2C care%2Fassisted living facilities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>S-1 Storage%2C moderate hazard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>S-2 Storage%2C low hazard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>U Utility%2C miscellaneous</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Use_Type__c</picklist>
+        <values>
+            <fullName>Duplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Industrial</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Institutional</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobile Home</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Multi Family Dwelling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Single Family Dwelling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Townhouse</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Work_Type2__c</picklist>
+        <values>
+            <fullName>Commercial</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mixed-Use Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - 3 or More Units</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - SFD%2FDuplex</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Max_2_suppression_systems_existing__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>New_Address__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Occupancy_Type__c</picklist>
+        <values>
+            <fullName>Accessory Dwelling Unit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accessory Structure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Apartment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Assembly-Churches %26 Clubs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Care Facility</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cellular Site</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cellular Tower</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial Parking Garage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Condominium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Duplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fourplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garage-Major</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garage-Minor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hotels-Motels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Industrial</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manufacturing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mixed Use</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Residential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Office</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Patio-Deck-Porch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pool</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Restaurant Class A Occupancy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Restaurant Class B Occupancy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Retail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>School</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Single-Family Dwelling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Special Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Townhouse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Triplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warehouse %28High Pile%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warehouse %28Non-High Pile%29</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Oil_Methane_Inspection_is_Required__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Oil_Methane_Review_is_Required__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Plan_Review_Milestone_Completed__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Plans_Already_Submitted__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pre_Inspection_Completed__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pre_Inspection_Required__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Related_to_school_mobile_food_hospital__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Repairs_and_or_Replacements__c</picklist>
+        <values>
+            <fullName>Interior Sanitary Piping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Interior Water Piping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Equipment - backflow preventer pressure regulator</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Residential_Tenant_Need_to_be_Relocated__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Rewire_or_Addition__c</picklist>
+        <values>
+            <fullName>Addition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rewire</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Role_Type__c</picklist>
+        <values>
+            <fullName>Business Owner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Home Owner%2FOwner Builder</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Utility Company</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sub_Type_Quick_Permit__c</picklist>
+        <values>
+            <fullName>Accessory Residential Structure%2FBuilding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Air Conditioning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Antenna</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bathroom%2FKitchen Renovation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Between 7 and 30 days</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Boom Lift</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building Materials</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change in Building%2FFloor Area</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change in Occupancy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change in Use</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Construction Vehicles</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Crane</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Debris Receptacle %28Dumpster%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Driveway</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Driveway Parking Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Drywall</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>E - Electrical Meter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>E - Electrical Vehicle Charger</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>E - Fire Alarm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>E - General Electrical Work</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>E - Rewire</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EV Charger</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electrical Vehicle Charging Station</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Entire Structure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Exterior Modification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extinguishing Systems Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Facade Improvement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fence</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fence Wall Combo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fence%2FWall</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Alarm Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Sprinkler</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Flag Pole</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Foundation Only</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Interior Remodel%2FDemolition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Less than 7 Days</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>O - Reroof</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P - Fire Sprinkler</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P - Fixtures Replacement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P - Fixtures Replacement %28Multi Family Only%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P - General Plumbing Work</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P - Piping Replacement %28Like-for-Like%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Patio Cover%2FAwning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plaster</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plumbing%2FPiping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Protective Canopy%2FPedestrian Barricade</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RE - Battery Storage Only for Existing PV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RE - Solar PV Installation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RE - Solar PV Installation w%2FBattery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RE - Solar Water Heater System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Relocation From</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Relocation To</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reroof</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Retaining Wall</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Roofing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sandblasting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scaffolding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shell Only</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sidewalk</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sidewalk Closure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solar App%2FPhotovoltaic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swimming Pool</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temporary Fencing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Heater</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wetbar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Window</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Windows and Doors Replacement</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Submittal_Type__c</picklist>
+        <values>
+            <fullName>Expedite</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Regular</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Work_Involved__c</picklist>
+        <values>
+            <fullName>Electrical Work</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plumbing Work</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tent</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Work_Type_Multiselect__c</picklist>
+        <values>
+            <fullName>400%2B Amp Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accessory Structure - Pool</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Addition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Air Conditioning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Alteration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Annual Soft Serve Health Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Backflow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bar%2FTavern</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bath remodel non-exterior%2C non-structural</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bathroom Remodel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bin Permit %28Dumpster%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bin Permit %28Storage%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Body Piercing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Booth</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Caterer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change of Address</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change of Contractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Circuit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closure of residential driveway approach</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Code Modification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commerical</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commissary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complex Structure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Conduit Only</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Construction Utility Release</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Conveying Systems</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cottage Food Operations %E2%80%93 Class A</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cottage Food Operations %E2%80%93 Class B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cross Connections%2FRecycled Water</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cultivation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Demolition %2F Removal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dispensary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dock Addition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dock Alteration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dock Demo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dock New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dock Repair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Drain</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Drain%2C Waste%2C Vent System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Drain%2FWaste%2FVent System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Driveway replacement only %28no modification%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dry Cleaners</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electric Vehicle Charging Station</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electrical General</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electrical New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electrical Tenant Improvement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Emergency Response</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Energy Storage System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Enlarge %2F Reduce</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Environmental Venting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Access</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Alarm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Pump</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Smoke Damper</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fireplace</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Food Market Retail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Food Processors</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Food Warehouse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gas Line</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gas System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gas Venting System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grease Trap</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HVAC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HVACR - Residential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HVACR System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hardwired Carbon Monoxide Detector</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hardwired Smoke Detector</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Health Spa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Heating</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hood</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hood Suppression System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Host Facility</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>House Move</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Install Backflow Prevention</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Install Earthquake Valve</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Install Electric Service Less than 600 volts and Up to 400 AMPs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Install Radiant Barrier in Attic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Install Security Bars</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kitchen Remodel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kitchen and bath remodel non-exterior%2C non-structural</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kitchen remodel non-exterior%2C non-structural</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Laundromat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Licensed Health Care Facility</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low Impact Development</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low Voltage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MEHKO %E2%80%93 Micro Enterprise Home Kitchen</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MJ Preliminary Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manufacturing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Massage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mechanical</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mechanical General</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mechanical New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mechanical Tenant Improvement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Medical Waste</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Menu%2FEquipment Change %28Minor Remodel%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Microbusiness</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Misc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Miscellaneous</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Miscellaneous Fees</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Miscellaneous Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mixed-Use Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobile Food %E2%80%93 Food Cart</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobile Food %E2%80%93 Food Vehicle</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New or Replacements of Outlets%2C Switches%2C and Lighting Fixtures</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oil Well Abandonment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oil Well New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oil Well Re-Drill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ownership Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Permanent Makeup</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plumbing Alteration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plumbing New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plumbing Tenant Improvement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Public Pool%2FSpa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ROW Usage Related To On-Site Construction Work</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Re-Roof</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Re-Stucco</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Refrigeration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Remodel Remodel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Removal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Repair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Replace A%2FC Units</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Replace Plumbing Fixtures</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Replace Siding with New Stucco</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Replace Underground Water Pipes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Replace Wall Heater</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Replace Water Heater</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Replacement of curb and gutter %3C 60 LF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Replacement of sidewalk %3C 60 LF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - 3 or More Units</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - SFD%2FDuplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Restaurant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rewire</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rewire or Add Devices</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SFD%2FDuplex - Combo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Satellite Facility%2FKiosk</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>School</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sewage Disposal System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sewer Cap</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sewer Line</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Simple Structure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Site Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Slope Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Smoke Detector</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solar Photovoltaic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solar Photovoltaic and Energy Storage System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Special Inspection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sprinkler</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sprinkler System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Standpipe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Storm Drain System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Structure Removal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Suppression</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tanks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tattoo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temp Food</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temporary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temporary Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temporary Structure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tenant Improvement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tobacco Retail Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vent System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Waste</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Heater</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Pipe Replacement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Window%2FDoor Change Out</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>isAnyPlanReviewExpired__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

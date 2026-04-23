@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Roof_Slope_17_or_Detached_Structure__c</fullName>
+    <inlineHelpText>Roof slope is 2 units vertical in 12 units horizontal (17% slope) or less OR the Solar PV will be installed
+over a detached nonhabitable structure (e.g., detached garage, parking shade structure, carport, solar
+trellis, etc.) [CRC R324.6]</inlineHelpText>
+    <label>Roof Slope ≤17% or Detached Structure</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

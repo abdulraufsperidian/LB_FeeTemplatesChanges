@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CheckWorkAndOccType</fullName>
+    <active>true</active>
+    <description>Check If at least one Work And Occ. type is selected.</description>
+    <errorConditionFormula>OR(
+    AND(
+        ISBLANK(TEXT(MUSW__Work_Type2__c)),
+        NOT(ISPICKVAL(MUSW__Type2__c, &quot;Landscaping/MWELO&quot;))
+    ),
+    AND(
+        ISBLANK(Occupancy_Type__c),
+        NOT(ISPICKVAL(Department__c, &quot;PW - Standard&quot;))
+    )
+)</errorConditionFormula>
+    <errorMessage>Please select at least one Work Type and one Occupancy Type.</errorMessage>
+</ValidationRule>

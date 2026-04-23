@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PV_Breaker_Opposite_Panel_Loads__c</fullName>
+    <inlineHelpText>Solar PV’s breaker(s) will be connected on the opposite end of the service panel (and subpanel(s) if
+applicable) that contain loads [CEC 705.12(B)(3)(2)]</inlineHelpText>
+    <label>PV Breaker Opposite Panel Loads</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

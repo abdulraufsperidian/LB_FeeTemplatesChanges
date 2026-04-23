@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FRANCHISE_MONITORING_WELL_MASTER_AGR__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>FRANCHISE / MONITORING WELL / MASTER AGR</label>
+    <lookupFilter>
+        <active>true</active>
+        <filterItems>
+            <field>MUSW__Permit2__c.MUSW__Type2__c</field>
+            <operation>equals</operation>
+            <value>Franchise Pipeline Construction, Monitoring Well</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>MUSW__Permit2__c</referenceTo>
+    <relationshipLabel>PW Permits</relationshipLabel>
+    <relationshipName>Permits</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>P10_Dwelling_Type__c</fullName>
+    <label>P10 - Dwelling Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>One-Family Dwelling</fullName>
+                <default>false</default>
+                <label>One-Family Dwelling</label>
+            </value>
+            <value>
+                <fullName>Two-Family Dwelling</fullName>
+                <default>false</default>
+                <label>Two-Family Dwelling</label>
+            </value>
+            <value>
+                <fullName>Multi Family Dwelling</fullName>
+                <default>false</default>
+                <label>Multi Family Dwelling</label>
+            </value>
+            <value>
+                <fullName>Non-Residential Building</fullName>
+                <default>false</default>
+                <label>Non-Residential Building</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specify_ESS_Location_with_Vent__c</fullName>
+    <inlineHelpText>Specify Location for ESS with mechanical ventilation</inlineHelpText>
+    <label>Specify ESS Location with Vent</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Detached garage or detached accessory building/structure</fullName>
+                <default>false</default>
+                <label>Detached garage or detached accessory building/structure</label>
+            </value>
+            <value>
+                <fullName>Attached garage separated from the dwelling unit living space per CRC R302.6</fullName>
+                <default>false</default>
+                <label>Attached garage separated from the dwelling unit living space per CRC R302.6</label>
+            </value>
+            <value>
+                <fullName>Outdoor or exterior side of exterior wall not located a min. 36” from doors and windows of dwelling unit; mechanical ventilation is not required</fullName>
+                <default>false</default>
+                <label>Outdoor or exterior side of exterior wall not located a min. 36” from doors and windows of dwelling unit; mechanical ventilation is not required</label>
+            </value>
+            <value>
+                <fullName>Enclosed utility closet, basement, storage or utility space within dwelling unit with finished (Type X gypsum board) or noncombustible walls and ceilings [CRC R328.4]</fullName>
+                <default>false</default>
+                <label>Enclosed utility closet, basement, storage or utility space within dwelling unit with finished (Type X gypsum board) or noncombustible walls and ceilings [CRC R328.4]</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

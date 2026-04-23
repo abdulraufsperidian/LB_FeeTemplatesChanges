@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Roof_Structure_Appears_Sound__c</fullName>
+    <inlineHelpText>Roof structure appear structurally sound, without signs of alterations or significant structural
+deterioration or sagging (see Figure 1*)</inlineHelpText>
+    <label>Roof Structure Appears Sound</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

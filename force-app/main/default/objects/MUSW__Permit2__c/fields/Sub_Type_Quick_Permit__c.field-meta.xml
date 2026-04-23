@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Type_Quick_Permit__c</fullName>
+    <label>Sub Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Accessory Residential Structure/Building</fullName>
+                <default>false</default>
+                <label>Accessory Residential Structure/Building</label>
+            </value>
+            <value>
+                <fullName>Air Conditioning</fullName>
+                <default>false</default>
+                <label>Air Conditioning</label>
+            </value>
+            <value>
+                <fullName>Antenna</fullName>
+                <default>false</default>
+                <label>Antenna</label>
+            </value>
+            <value>
+                <fullName>Bathroom/Kitchen Renovation</fullName>
+                <default>false</default>
+                <label>Bathroom/Kitchen Renovation</label>
+            </value>
+            <value>
+                <fullName>Between 7 and 30 days</fullName>
+                <default>false</default>
+                <label>Between 7 and 30 days</label>
+            </value>
+            <value>
+                <fullName>Change in Building/Floor Area</fullName>
+                <default>false</default>
+                <label>Change in Building/Floor Area</label>
+            </value>
+            <value>
+                <fullName>Change in Occupancy</fullName>
+                <default>false</default>
+                <label>Change in Occupancy</label>
+            </value>
+            <value>
+                <fullName>Change in Use</fullName>
+                <default>false</default>
+                <label>Change in Use</label>
+            </value>
+            <value>
+                <fullName>Driveway</fullName>
+                <default>false</default>
+                <label>Driveway</label>
+            </value>
+            <value>
+                <fullName>E - Electrical Meter</fullName>
+                <default>false</default>
+                <label>E - Electrical Meter</label>
+            </value>
+            <value>
+                <fullName>E - Electrical Vehicle Charger</fullName>
+                <default>false</default>
+                <label>E - Electrical Vehicle Charger</label>
+            </value>
+            <value>
+                <fullName>E - Fire Alarm</fullName>
+                <default>false</default>
+                <label>E - Fire Alarm</label>
+            </value>
+            <value>
+                <fullName>E - General Electrical Work</fullName>
+                <default>false</default>
+                <label>E - General Electrical Work</label>
+            </value>
+            <value>
+                <fullName>E - Rewire</fullName>
+                <default>false</default>
+                <label>E - Rewire</label>
+            </value>
+            <value>
+                <fullName>Entire Structure</fullName>
+                <default>false</default>
+                <label>Entire Structure</label>
+            </value>
+            <value>
+                <fullName>Exterior Modification</fullName>
+                <default>false</default>
+                <label>Exterior Modification</label>
+            </value>
+            <value>
+                <fullName>Facade Improvement</fullName>
+                <default>false</default>
+                <label>Facade Improvement</label>
+            </value>
+            <value>
+                <fullName>Fence</fullName>
+                <default>false</default>
+                <label>Fence</label>
+            </value>
+            <value>
+                <fullName>Fence Wall Combo</fullName>
+                <default>false</default>
+                <label>Fence Wall Combo</label>
+            </value>
+            <value>
+                <fullName>Fire Sprinkler</fullName>
+                <default>false</default>
+                <label>Fire Sprinkler</label>
+            </value>
+            <value>
+                <fullName>Foundation Only</fullName>
+                <default>false</default>
+                <label>Foundation Only</label>
+            </value>
+            <value>
+                <fullName>Gate</fullName>
+                <default>false</default>
+                <label>Gate</label>
+            </value>
+            <value>
+                <fullName>General</fullName>
+                <default>false</default>
+                <label>General</label>
+            </value>
+            <value>
+                <fullName>Interior Remodel/Demolition</fullName>
+                <default>false</default>
+                <label>Interior Remodel/Demolition</label>
+            </value>
+            <value>
+                <fullName>Less than 7 Days</fullName>
+                <default>false</default>
+                <label>Less than 7 Days</label>
+            </value>
+            <value>
+                <fullName>New Building</fullName>
+                <default>false</default>
+                <label>New Building</label>
+            </value>
+            <value>
+                <fullName>O - Reroof</fullName>
+                <default>false</default>
+                <label>O - Reroof</label>
+            </value>
+            <value>
+                <fullName>P - Fire Sprinkler</fullName>
+                <default>false</default>
+                <label>P - Fire Sprinkler</label>
+            </value>
+            <value>
+                <fullName>P - Fixtures Replacement</fullName>
+                <default>false</default>
+                <label>P - Fixtures Replacement</label>
+            </value>
+            <value>
+                <fullName>P - Fixtures Replacement (Multi Family Only)</fullName>
+                <default>false</default>
+                <label>P - Fixtures Replacement (Multi Family Only)</label>
+            </value>
+            <value>
+                <fullName>P - General Plumbing Work</fullName>
+                <default>false</default>
+                <label>P - General Plumbing Work</label>
+            </value>
+            <value>
+                <fullName>P - Piping Replacement (Like-for-Like)</fullName>
+                <default>false</default>
+                <label>P - Piping Replacement (Like-for-Like)</label>
+            </value>
+            <value>
+                <fullName>Plumbing/Piping</fullName>
+                <default>false</default>
+                <label>Plumbing/Piping</label>
+            </value>
+            <value>
+                <fullName>RE - Battery Storage Only for Existing PV</fullName>
+                <default>false</default>
+                <label>RE - Battery Storage Only for Existing PV</label>
+            </value>
+            <value>
+                <fullName>RE - Solar PV Installation</fullName>
+                <default>false</default>
+                <label>RE - Solar PV Installation</label>
+            </value>
+            <value>
+                <fullName>RE - Solar PV Installation w/Battery</fullName>
+                <default>false</default>
+                <label>RE - Solar PV Installation w/Battery</label>
+            </value>
+            <value>
+                <fullName>RE - Solar Water Heater System</fullName>
+                <default>false</default>
+                <label>RE - Solar Water Heater System</label>
+            </value>
+            <value>
+                <fullName>Relocation From</fullName>
+                <default>false</default>
+                <label>Relocation From</label>
+            </value>
+            <value>
+                <fullName>Relocation To</fullName>
+                <default>false</default>
+                <label>Relocation To</label>
+            </value>
+            <value>
+                <fullName>Reroof</fullName>
+                <default>false</default>
+                <label>Reroof</label>
+            </value>
+            <value>
+                <fullName>Retaining Wall</fullName>
+                <default>false</default>
+                <label>Retaining Wall</label>
+            </value>
+            <value>
+                <fullName>Shell Only</fullName>
+                <default>false</default>
+                <label>Shell Only</label>
+            </value>
+            <value>
+                <fullName>Sidewalk</fullName>
+                <default>false</default>
+                <label>Sidewalk</label>
+            </value>
+            <value>
+                <fullName>Swimming Pool</fullName>
+                <default>false</default>
+                <label>Swimming Pool</label>
+            </value>
+            <value>
+                <fullName>Wetbar</fullName>
+                <default>false</default>
+                <label>Wetbar</label>
+            </value>
+            <value>
+                <fullName>Window</fullName>
+                <default>false</default>
+                <label>Window</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Water Heater</fullName>
+                <default>false</default>
+                <label>Water Heater</label>
+            </value>
+            <value>
+                <fullName>Electrical Vehicle Charging Station</fullName>
+                <default>false</default>
+                <label>Electrical Vehicle Charging Station</label>
+            </value>
+            <value>
+                <fullName>Boom Lift</fullName>
+                <default>false</default>
+                <label>Boom Lift</label>
+            </value>
+            <value>
+                <fullName>Building Materials</fullName>
+                <default>false</default>
+                <label>Building Materials</label>
+            </value>
+            <value>
+                <fullName>Construction Vehicles</fullName>
+                <default>false</default>
+                <label>Construction Vehicles</label>
+            </value>
+            <value>
+                <fullName>Crane</fullName>
+                <default>false</default>
+                <label>Crane</label>
+            </value>
+            <value>
+                <fullName>Debris Receptacle (Dumpster)</fullName>
+                <default>false</default>
+                <label>Debris Receptacle (Dumpster)</label>
+            </value>
+            <value>
+                <fullName>Protective Canopy/Pedestrian Barricade</fullName>
+                <default>false</default>
+                <label>Protective Canopy/Pedestrian Barricade</label>
+            </value>
+            <value>
+                <fullName>Scaffolding</fullName>
+                <default>false</default>
+                <label>Scaffolding</label>
+            </value>
+            <value>
+                <fullName>Sidewalk Closure</fullName>
+                <default>false</default>
+                <label>Sidewalk Closure</label>
+            </value>
+            <value>
+                <fullName>Temporary Fencing</fullName>
+                <default>false</default>
+                <label>Temporary Fencing</label>
+            </value>
+            <value>
+                <fullName>Roofing</fullName>
+                <default>false</default>
+                <label>Roofing</label>
+            </value>
+            <value>
+                <fullName>Drywall</fullName>
+                <default>false</default>
+                <label>Drywall</label>
+            </value>
+            <value>
+                <fullName>EV Charger</fullName>
+                <default>false</default>
+                <label>EV Charger</label>
+            </value>
+            <value>
+                <fullName>Fence/Wall</fullName>
+                <default>false</default>
+                <label>Fence/Wall</label>
+            </value>
+            <value>
+                <fullName>Patio Cover/Awning</fullName>
+                <default>false</default>
+                <label>Patio Cover/Awning</label>
+            </value>
+            <value>
+                <fullName>Plaster</fullName>
+                <default>false</default>
+                <label>Plaster</label>
+            </value>
+            <value>
+                <fullName>Flag Pole</fullName>
+                <default>false</default>
+                <label>Flag Pole</label>
+            </value>
+            <value>
+                <fullName>Sandblasting</fullName>
+                <default>false</default>
+                <label>Sandblasting</label>
+            </value>
+            <value>
+                <fullName>Solar App/Photovoltaic</fullName>
+                <default>false</default>
+                <label>Solar App/Photovoltaic</label>
+            </value>
+            <value>
+                <fullName>Windows and Doors Replacement</fullName>
+                <default>false</default>
+                <label>Windows and Doors Replacement</label>
+            </value>
+            <value>
+                <fullName>Extinguishing Systems Permit</fullName>
+                <default>false</default>
+                <label>Extinguishing Systems Permit</label>
+            </value>
+            <value>
+                <fullName>Driveway Parking Permit</fullName>
+                <default>false</default>
+                <label>Driveway Parking Permit</label>
+            </value>
+            <value>
+                <fullName>Fire Alarm Permit</fullName>
+                <default>false</default>
+                <label>Fire Alarm Permit</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

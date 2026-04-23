@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Copper_Wire_Disconnect_1_2_Fam__c</fullName>
+    <inlineHelpText>Copper wire conductor size will not exceed a length of 75’-0”, installed within a min. 1” conduit, and
+comply with the following information shown below per CEC Table 310.15(B)(16) (based on 60ºC,
+Types TW, UF):
+▪ Provide #12 AWG conductors for 20A circuit; or
+▪ Provide #10 AWG conductors for 30A circuit; or
+▪ Provide #8 AWG conductors for 40A circuit; or
+▪ Provide #6 AWG conductors for 50A; AND
+▪ Provide a readily accessible disconnecting means for the EVSE and capable of being locked</inlineHelpText>
+    <label>Copper Wire &amp; Disconnect (1–2 Fam)</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

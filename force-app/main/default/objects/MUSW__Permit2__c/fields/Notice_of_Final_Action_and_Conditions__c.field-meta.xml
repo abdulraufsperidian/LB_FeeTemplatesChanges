@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Notice_of_Final_Action_and_Conditions__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <inlineHelpText>Notice of Final Action and Conditions of Approval (NOFA/COA)</inlineHelpText>
+    <label>Notice of Final Action and Conditions</label>
+    <lookupFilter>
+        <active>true</active>
+        <booleanFilter>1 OR 2</booleanFilter>
+        <filterItems>
+            <field>$Source.Department__c</field>
+            <operation>equals</operation>
+            <value>PW - OTC</value>
+        </filterItems>
+        <filterItems>
+            <field>$Source.Department__c</field>
+            <operation>equals</operation>
+            <value>PW - Standard</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>MUSW__Permit2__c</referenceTo>
+    <relationshipLabel>Permits (Notice of Final Action and Conditions)</relationshipLabel>
+    <relationshipName>NOFA_COA</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

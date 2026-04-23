@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_Loss_of_Landscape_Area__c</fullName>
+    <inlineHelpText>EVCS will not result in the reduction of existing landscape area if located outdoor</inlineHelpText>
+    <label>No Loss of Landscape Area</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

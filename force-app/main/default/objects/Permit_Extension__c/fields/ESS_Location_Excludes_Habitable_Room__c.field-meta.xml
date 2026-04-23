@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ESS_Location_Excludes_Habitable_Room__c</fullName>
+    <inlineHelpText>ESS will not be installed in a sleeping room (e.g., bedroom), or closet or space opening directly into a sleeping room or habitable spaces (e.g., living room, family room, den room, etc.) of the dwelling unit [CRC R328.4]</inlineHelpText>
+    <label>ESS Location Excludes Habitable Room</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

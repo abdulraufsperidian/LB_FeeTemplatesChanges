@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Completion_Without_Tasks</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISPICKVAL(MUSW__Status__c, &quot;Completed&quot;),
+    NOT(All_Tasks_Completed__c),
+    ISPICKVAL(MUSW__Phase__c, &quot;Close Out&quot;),
+    OR(
+        ISPICKVAL(Department__c, &quot;BS - Express&quot;),
+        ISPICKVAL(Department__c, &quot;BS - Plan Review&quot;),
+        ISPICKVAL(Department__c, &quot;PW - OTC&quot;),
+        ISPICKVAL(Department__c, &quot;PW - Standard&quot;),
+        ISPICKVAL(Department__c, &quot;Fire&quot;),
+        ISPICKVAL(Department__c, &quot;Fire OTC&quot;)
+    )
+)</errorConditionFormula>
+    <errorMessage>Status cannot be set to Completed until all tasks are completed.</errorMessage>
+</ValidationRule>

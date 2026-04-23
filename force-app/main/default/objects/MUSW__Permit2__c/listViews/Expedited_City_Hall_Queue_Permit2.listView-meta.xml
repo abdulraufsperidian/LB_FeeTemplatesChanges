@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expedited_City_Hall_Queue_Permit2</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Expedited City Hall Queue</label>
+    <queue>Expedited_City_Hall_Queue</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

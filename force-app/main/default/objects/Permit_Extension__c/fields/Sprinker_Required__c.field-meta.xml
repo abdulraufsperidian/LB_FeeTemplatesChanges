@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sprinker_Required__c</fullName>
+    <label>Sprinker Required</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Yes</fullName>
+                <default>false</default>
+                <label>Yes</label>
+            </value>
+            <value>
+                <fullName>No</fullName>
+                <default>false</default>
+                <label>No</label>
+            </value>
+            <value>
+                <fullName>No - Existing</fullName>
+                <default>false</default>
+                <label>No - Existing</label>
+            </value>
+            <value>
+                <fullName>N/A</fullName>
+                <default>false</default>
+                <label>N/A</label>
+            </value>
+            <value>
+                <fullName>N/C</fullName>
+                <default>false</default>
+                <label>N/C</label>
+            </value>
+            <value>
+                <fullName>Garage Only</fullName>
+                <default>false</default>
+                <label>Garage Only</label>
+            </value>
+            <value>
+                <fullName>Hood Only</fullName>
+                <default>false</default>
+                <label>Hood Only</label>
+            </value>
+            <value>
+                <fullName>Yes - NFPA 13 D</fullName>
+                <default>false</default>
+                <label>Yes - NFPA 13 D</label>
+            </value>
+            <value>
+                <fullName>Yes - NFPA 13 R</fullName>
+                <default>false</default>
+                <label>Yes - NFPA 13 R</label>
+            </value>
+            <value>
+                <fullName>Yes - NFPA 13</fullName>
+                <default>false</default>
+                <label>Yes - NFPA 13</label>
+            </value>
+            <value>
+                <fullName>Yes - Existing</fullName>
+                <default>false</default>
+                <label>Yes - Existing</label>
+            </value>
+            <value>
+                <fullName>Yes - Basement Only</fullName>
+                <default>false</default>
+                <label>Yes - Basement Only</label>
+            </value>
+            <value>
+                <fullName>TBD</fullName>
+                <default>false</default>
+                <label>TBD</label>
+            </value>
+            <value>
+                <fullName>Partial</fullName>
+                <default>false</default>
+                <label>Partial</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

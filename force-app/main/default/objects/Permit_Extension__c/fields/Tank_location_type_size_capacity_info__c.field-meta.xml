@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tank_location_type_size_capacity_info__c</fullName>
+    <inlineHelpText>Indicate the location or proposed location and the type of construction, dimensions, and capacity of all tanks
+used or intended to be used in conjunction with operations (max. 63,000 gal/well), plot plan required for new or
+relocated tanks.</inlineHelpText>
+    <label>Tank location, type, size, capacity info</label>
+    <length>32768</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

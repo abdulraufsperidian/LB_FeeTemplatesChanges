@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>X3_0_min_from_rear_property_line__c</fullName>
+    <inlineHelpText>Equipment is a minimum of 3&apos;-0&quot; away from the rear property line (to outer face of unit)</inlineHelpText>
+    <label>3&apos;-0&quot; min. from rear property line</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PV_Pathways_Clear_of_Obstructions__c</fullName>
+    <inlineHelpText>Pathways will be in areas with minimal obstructions (e.g., vent pipes, conduit, or mechanical
+equipment) [CRC R324.6.1]</inlineHelpText>
+    <label>PV Pathways Clear of Obstructions</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,873 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Work_Type_Multiselect__c</fullName>
+    <description>Santa Monica Public Works</description>
+    <label>Work Type Multiselect</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Replace Plumbing Fixtures</fullName>
+                <default>false</default>
+                <label>Replace Plumbing Fixtures</label>
+            </value>
+            <value>
+                <fullName>Replace Underground Water Pipes</fullName>
+                <default>false</default>
+                <label>Replace Underground Water Pipes</label>
+            </value>
+            <value>
+                <fullName>Install Backflow Prevention</fullName>
+                <default>false</default>
+                <label>Install Backflow Prevention</label>
+            </value>
+            <value>
+                <fullName>Sewer Cap</fullName>
+                <default>false</default>
+                <label>Sewer Cap</label>
+            </value>
+            <value>
+                <fullName>Replace Water Heater</fullName>
+                <default>false</default>
+                <label>Replace Water Heater</label>
+            </value>
+            <value>
+                <fullName>Install Earthquake Valve</fullName>
+                <default>false</default>
+                <label>Install Earthquake Valve</label>
+            </value>
+            <value>
+                <fullName>New</fullName>
+                <default>false</default>
+                <label>New</label>
+            </value>
+            <value>
+                <fullName>Enlarge / Reduce</fullName>
+                <default>false</default>
+                <label>Enlarge / Reduce</label>
+            </value>
+            <value>
+                <fullName>Remodel Remodel</fullName>
+                <default>false</default>
+                <label>Remodel Remodel</label>
+            </value>
+            <value>
+                <fullName>Kitchen remodel non-exterior, non-structural</fullName>
+                <default>false</default>
+                <label>Kitchen remodel non-exterior, non-structural</label>
+            </value>
+            <value>
+                <fullName>Bath remodel non-exterior, non-structural</fullName>
+                <default>false</default>
+                <label>Bath remodel non-exterior, non-structural</label>
+            </value>
+            <value>
+                <fullName>Kitchen and bath remodel non-exterior, non-structural</fullName>
+                <default>false</default>
+                <label>Kitchen and bath remodel non-exterior, non-structural</label>
+            </value>
+            <value>
+                <fullName>Install Electric Service Less than 600 volts and Up to 400 AMPs</fullName>
+                <default>false</default>
+                <label>Install Electric Service Less than 600 volts and Up to 400 AMPs</label>
+            </value>
+            <value>
+                <fullName>Hardwired Carbon Monoxide Detector</fullName>
+                <default>false</default>
+                <label>Hardwired Carbon Monoxide Detector</label>
+            </value>
+            <value>
+                <fullName>Rewire or Add Devices</fullName>
+                <default>false</default>
+                <label>Rewire or Add Devices</label>
+            </value>
+            <value>
+                <fullName>Hardwired Smoke Detector</fullName>
+                <default>false</default>
+                <label>Hardwired Smoke Detector</label>
+            </value>
+            <value>
+                <fullName>New or Replacements of Outlets, Switches, and Lighting Fixtures</fullName>
+                <default>false</default>
+                <label>New or Replacements of Outlets, Switches, and Lighting Fixtures</label>
+            </value>
+            <value>
+                <fullName>Install Radiant Barrier in Attic</fullName>
+                <default>false</default>
+                <label>Install Radiant Barrier in Attic</label>
+            </value>
+            <value>
+                <fullName>Replace A/C Units</fullName>
+                <default>false</default>
+                <label>Replace A/C Units</label>
+            </value>
+            <value>
+                <fullName>Replace Wall Heater</fullName>
+                <default>false</default>
+                <label>Replace Wall Heater</label>
+            </value>
+            <value>
+                <fullName>Re-Stucco</fullName>
+                <default>false</default>
+                <label>Re-Stucco</label>
+            </value>
+            <value>
+                <fullName>Replace Siding with New Stucco</fullName>
+                <default>false</default>
+                <label>Replace Siding with New Stucco</label>
+            </value>
+            <value>
+                <fullName>Window/Door Change Out</fullName>
+                <default>false</default>
+                <label>Window/Door Change Out</label>
+            </value>
+            <value>
+                <fullName>Install Security Bars</fullName>
+                <default>false</default>
+                <label>Install Security Bars</label>
+            </value>
+            <value>
+                <fullName>ROW Usage Related To On-Site Construction Work</fullName>
+                <default>false</default>
+                <label>ROW Usage Related To On-Site Construction Work</label>
+            </value>
+            <value>
+                <fullName>Addition</fullName>
+                <default>false</default>
+                <label>Addition</label>
+            </value>
+            <value>
+                <fullName>Alteration</fullName>
+                <default>false</default>
+                <label>Alteration</label>
+            </value>
+            <value>
+                <fullName>Temporary</fullName>
+                <default>false</default>
+                <label>Temporary</label>
+            </value>
+            <value>
+                <fullName>Sprinkler</fullName>
+                <default>false</default>
+                <label>Sprinkler</label>
+            </value>
+            <value>
+                <fullName>Water Heater</fullName>
+                <default>false</default>
+                <label>Water Heater</label>
+            </value>
+            <value>
+                <fullName>Installation</fullName>
+                <default>false</default>
+                <label>Installation</label>
+            </value>
+            <value>
+                <fullName>HVAC</fullName>
+                <default>false</default>
+                <label>HVAC</label>
+            </value>
+            <value>
+                <fullName>General</fullName>
+                <default>false</default>
+                <label>General</label>
+            </value>
+            <value>
+                <fullName>400+ Amp Service</fullName>
+                <default>false</default>
+                <label>400+ Amp Service</label>
+            </value>
+            <value>
+                <fullName>Re-Roof</fullName>
+                <default>false</default>
+                <label>Re-Roof</label>
+            </value>
+            <value>
+                <fullName>Tenant Improvement</fullName>
+                <default>false</default>
+                <label>Tenant Improvement</label>
+            </value>
+            <value>
+                <fullName>Accessory Structure - Pool</fullName>
+                <default>false</default>
+                <label>Accessory Structure - Pool</label>
+            </value>
+            <value>
+                <fullName>Slope Change</fullName>
+                <default>false</default>
+                <label>Slope Change</label>
+            </value>
+            <value>
+                <fullName>Structure Removal</fullName>
+                <default>false</default>
+                <label>Structure Removal</label>
+            </value>
+            <value>
+                <fullName>Air Conditioning</fullName>
+                <default>false</default>
+                <label>Air Conditioning</label>
+            </value>
+            <value>
+                <fullName>Environmental Venting</fullName>
+                <default>false</default>
+                <label>Environmental Venting</label>
+            </value>
+            <value>
+                <fullName>Fire Smoke Damper</fullName>
+                <default>false</default>
+                <label>Fire Smoke Damper</label>
+            </value>
+            <value>
+                <fullName>Fireplace</fullName>
+                <default>false</default>
+                <label>Fireplace</label>
+            </value>
+            <value>
+                <fullName>Mechanical</fullName>
+                <default>false</default>
+                <label>Mechanical</label>
+            </value>
+            <value>
+                <fullName>Gas Venting System</fullName>
+                <default>false</default>
+                <label>Gas Venting System</label>
+            </value>
+            <value>
+                <fullName>Heating</fullName>
+                <default>false</default>
+                <label>Heating</label>
+            </value>
+            <value>
+                <fullName>Hood</fullName>
+                <default>false</default>
+                <label>Hood</label>
+            </value>
+            <value>
+                <fullName>HVACR System</fullName>
+                <default>false</default>
+                <label>HVACR System</label>
+            </value>
+            <value>
+                <fullName>Mechanical General</fullName>
+                <default>false</default>
+                <label>Mechanical General</label>
+            </value>
+            <value>
+                <fullName>Mechanical New</fullName>
+                <default>false</default>
+                <label>Mechanical New</label>
+            </value>
+            <value>
+                <fullName>Mechanical Tenant Improvement</fullName>
+                <default>false</default>
+                <label>Mechanical Tenant Improvement</label>
+            </value>
+            <value>
+                <fullName>Refrigeration</fullName>
+                <default>false</default>
+                <label>Refrigeration</label>
+            </value>
+            <value>
+                <fullName>Smoke Detector</fullName>
+                <default>false</default>
+                <label>Smoke Detector</label>
+            </value>
+            <value>
+                <fullName>Conveying Systems</fullName>
+                <default>false</default>
+                <label>Conveying Systems</label>
+            </value>
+            <value>
+                <fullName>Bathroom Remodel</fullName>
+                <default>false</default>
+                <label>Bathroom Remodel</label>
+            </value>
+            <value>
+                <fullName>Drain, Waste, Vent System</fullName>
+                <default>false</default>
+                <label>Drain, Waste, Vent System</label>
+            </value>
+            <value>
+                <fullName>Gas System</fullName>
+                <default>false</default>
+                <label>Gas System</label>
+            </value>
+            <value>
+                <fullName>Kitchen Remodel</fullName>
+                <default>false</default>
+                <label>Kitchen Remodel</label>
+            </value>
+            <value>
+                <fullName>Plumbing New</fullName>
+                <default>false</default>
+                <label>Plumbing New</label>
+            </value>
+            <value>
+                <fullName>Plumbing Tenant Improvement</fullName>
+                <default>false</default>
+                <label>Plumbing Tenant Improvement</label>
+            </value>
+            <value>
+                <fullName>Sewer Line</fullName>
+                <default>false</default>
+                <label>Sewer Line</label>
+            </value>
+            <value>
+                <fullName>Water Pipe Replacement</fullName>
+                <default>false</default>
+                <label>Water Pipe Replacement</label>
+            </value>
+            <value>
+                <fullName>Water Service</fullName>
+                <default>false</default>
+                <label>Water Service</label>
+            </value>
+            <value>
+                <fullName>Plumbing Alteration</fullName>
+                <default>false</default>
+                <label>Plumbing Alteration</label>
+            </value>
+            <value>
+                <fullName>Storm Drain System</fullName>
+                <default>false</default>
+                <label>Storm Drain System</label>
+            </value>
+            <value>
+                <fullName>Commerical</fullName>
+                <default>false</default>
+                <label>Commerical</label>
+            </value>
+            <value>
+                <fullName>Mixed-Use Building</fullName>
+                <default>false</default>
+                <label>Mixed-Use Building</label>
+            </value>
+            <value>
+                <fullName>Residential - SFD/Duplex</fullName>
+                <default>false</default>
+                <label>Residential - SFD/Duplex</label>
+            </value>
+            <value>
+                <fullName>Residential - 3 or More Units</fullName>
+                <default>false</default>
+                <label>Residential - 3 or More Units</label>
+            </value>
+            <value>
+                <fullName>SFD/Duplex - Combo</fullName>
+                <default>false</default>
+                <label>SFD/Duplex - Combo</label>
+            </value>
+            <value>
+                <fullName>Circuit</fullName>
+                <default>false</default>
+                <label>Circuit</label>
+            </value>
+            <value>
+                <fullName>Conduit Only</fullName>
+                <default>false</default>
+                <label>Conduit Only</label>
+            </value>
+            <value>
+                <fullName>Electric Vehicle Charging Station</fullName>
+                <default>false</default>
+                <label>Electric Vehicle Charging Station</label>
+            </value>
+            <value>
+                <fullName>Electrical General</fullName>
+                <default>false</default>
+                <label>Electrical General</label>
+            </value>
+            <value>
+                <fullName>Electrical New</fullName>
+                <default>false</default>
+                <label>Electrical New</label>
+            </value>
+            <value>
+                <fullName>Electrical Tenant Improvement</fullName>
+                <default>false</default>
+                <label>Electrical Tenant Improvement</label>
+            </value>
+            <value>
+                <fullName>Energy Storage System</fullName>
+                <default>false</default>
+                <label>Energy Storage System</label>
+            </value>
+            <value>
+                <fullName>Low Voltage</fullName>
+                <default>false</default>
+                <label>Low Voltage</label>
+            </value>
+            <value>
+                <fullName>Rewire</fullName>
+                <default>false</default>
+                <label>Rewire</label>
+            </value>
+            <value>
+                <fullName>Service</fullName>
+                <default>false</default>
+                <label>Service</label>
+            </value>
+            <value>
+                <fullName>Site Power</fullName>
+                <default>false</default>
+                <label>Site Power</label>
+            </value>
+            <value>
+                <fullName>Solar Photovoltaic</fullName>
+                <default>false</default>
+                <label>Solar Photovoltaic</label>
+            </value>
+            <value>
+                <fullName>Solar Photovoltaic and Energy Storage System</fullName>
+                <default>false</default>
+                <label>Solar Photovoltaic and Energy Storage System</label>
+            </value>
+            <value>
+                <fullName>Temporary Power</fullName>
+                <default>false</default>
+                <label>Temporary Power</label>
+            </value>
+            <value>
+                <fullName>Drain</fullName>
+                <default>false</default>
+                <label>Drain</label>
+            </value>
+            <value>
+                <fullName>Waste</fullName>
+                <default>false</default>
+                <label>Waste</label>
+            </value>
+            <value>
+                <fullName>Vent System</fullName>
+                <default>false</default>
+                <label>Vent System</label>
+            </value>
+            <value>
+                <fullName>Drain/Waste/Vent System</fullName>
+                <default>false</default>
+                <label>Drain/Waste/Vent System</label>
+            </value>
+            <value>
+                <fullName>Gas Line</fullName>
+                <default>false</default>
+                <label>Gas Line</label>
+            </value>
+            <value>
+                <fullName>Complex Structure</fullName>
+                <default>false</default>
+                <label>Complex Structure</label>
+            </value>
+            <value>
+                <fullName>Simple Structure</fullName>
+                <default>false</default>
+                <label>Simple Structure</label>
+            </value>
+            <value>
+                <fullName>Dock New</fullName>
+                <default>false</default>
+                <label>Dock New</label>
+            </value>
+            <value>
+                <fullName>Dock Addition</fullName>
+                <default>false</default>
+                <label>Dock Addition</label>
+            </value>
+            <value>
+                <fullName>Dock Repair</fullName>
+                <default>false</default>
+                <label>Dock Repair</label>
+            </value>
+            <value>
+                <fullName>Dock Alteration</fullName>
+                <default>false</default>
+                <label>Dock Alteration</label>
+            </value>
+            <value>
+                <fullName>Dock Demo</fullName>
+                <default>false</default>
+                <label>Dock Demo</label>
+            </value>
+            <value>
+                <fullName>Oil Well Abandonment</fullName>
+                <default>false</default>
+                <label>Oil Well Abandonment</label>
+            </value>
+            <value>
+                <fullName>Oil Well New</fullName>
+                <default>false</default>
+                <label>Oil Well New</label>
+            </value>
+            <value>
+                <fullName>Oil Well Re-Drill</fullName>
+                <default>false</default>
+                <label>Oil Well Re-Drill</label>
+            </value>
+            <value>
+                <fullName>Change of Address</fullName>
+                <default>false</default>
+                <label>Change of Address</label>
+            </value>
+            <value>
+                <fullName>Change of Contractor</fullName>
+                <default>false</default>
+                <label>Change of Contractor</label>
+            </value>
+            <value>
+                <fullName>Construction Utility Release</fullName>
+                <default>false</default>
+                <label>Construction Utility Release</label>
+            </value>
+            <value>
+                <fullName>Ownership Change</fullName>
+                <default>false</default>
+                <label>Ownership Change</label>
+            </value>
+            <value>
+                <fullName>Code Modification</fullName>
+                <default>false</default>
+                <label>Code Modification</label>
+            </value>
+            <value>
+                <fullName>MJ Preliminary Review</fullName>
+                <default>false</default>
+                <label>MJ Preliminary Review</label>
+            </value>
+            <value>
+                <fullName>Miscellaneous Fees</fullName>
+                <default>false</default>
+                <label>Miscellaneous Fees</label>
+            </value>
+            <value>
+                <fullName>Special Inspection</fullName>
+                <default>false</default>
+                <label>Special Inspection</label>
+            </value>
+            <value>
+                <fullName>Miscellaneous Service</fullName>
+                <default>false</default>
+                <label>Miscellaneous Service</label>
+            </value>
+            <value>
+                <fullName>House Move</fullName>
+                <default>false</default>
+                <label>House Move</label>
+            </value>
+            <value>
+                <fullName>HVACR - Residential</fullName>
+                <default>false</default>
+                <label>HVACR - Residential</label>
+            </value>
+            <value>
+                <fullName>Temporary Structure</fullName>
+                <default>false</default>
+                <label>Temporary Structure</label>
+            </value>
+            <value>
+                <fullName>Miscellaneous</fullName>
+                <default>false</default>
+                <label>Miscellaneous</label>
+            </value>
+            <value>
+                <fullName>Demolition / Removal</fullName>
+                <default>false</default>
+                <label>Demolition / Removal</label>
+            </value>
+            <value>
+                <fullName>Repair</fullName>
+                <default>false</default>
+                <label>Repair</label>
+            </value>
+            <value>
+                <fullName>Closure of residential driveway approach</fullName>
+                <default>false</default>
+                <label>Closure of residential driveway approach</label>
+            </value>
+            <value>
+                <fullName>Replacement of curb and gutter &lt; 60 LF</fullName>
+                <default>false</default>
+                <label>Replacement of curb and gutter &lt; 60 LF</label>
+            </value>
+            <value>
+                <fullName>Replacement of sidewalk &lt; 60 LF</fullName>
+                <default>false</default>
+                <label>Replacement of sidewalk &lt; 60 LF</label>
+            </value>
+            <value>
+                <fullName>Driveway replacement only (no modification)</fullName>
+                <default>false</default>
+                <label>Driveway replacement only (no modification)</label>
+            </value>
+            <value>
+                <fullName>Bin Permit (Storage)</fullName>
+                <default>false</default>
+                <label>Bin Permit (Storage)</label>
+            </value>
+            <value>
+                <fullName>Bin Permit (Dumpster)</fullName>
+                <default>false</default>
+                <label>Bin Permit (Dumpster)</label>
+            </value>
+            <value>
+                <fullName>Restaurant</fullName>
+                <default>false</default>
+                <label>Restaurant</label>
+            </value>
+            <value>
+                <fullName>Bar/Tavern</fullName>
+                <default>false</default>
+                <label>Bar/Tavern</label>
+            </value>
+            <value>
+                <fullName>Food Market Retail</fullName>
+                <default>false</default>
+                <label>Food Market Retail</label>
+            </value>
+            <value>
+                <fullName>School</fullName>
+                <default>false</default>
+                <label>School</label>
+            </value>
+            <value>
+                <fullName>Licensed Health Care Facility</fullName>
+                <default>false</default>
+                <label>Licensed Health Care Facility</label>
+            </value>
+            <value>
+                <fullName>Satellite Facility/Kiosk</fullName>
+                <default>false</default>
+                <label>Satellite Facility/Kiosk</label>
+            </value>
+            <value>
+                <fullName>Food Processors</fullName>
+                <default>false</default>
+                <label>Food Processors</label>
+            </value>
+            <value>
+                <fullName>Food Warehouse</fullName>
+                <default>false</default>
+                <label>Food Warehouse</label>
+            </value>
+            <value>
+                <fullName>Caterer</fullName>
+                <default>false</default>
+                <label>Caterer</label>
+            </value>
+            <value>
+                <fullName>Host Facility</fullName>
+                <default>false</default>
+                <label>Host Facility</label>
+            </value>
+            <value>
+                <fullName>Backflow</fullName>
+                <default>false</default>
+                <label>Backflow</label>
+            </value>
+            <value>
+                <fullName>Grease Trap</fullName>
+                <default>false</default>
+                <label>Grease Trap</label>
+            </value>
+            <value>
+                <fullName>Menu/Equipment Change (Minor Remodel)</fullName>
+                <default>false</default>
+                <label>Menu/Equipment Change (Minor Remodel)</label>
+            </value>
+            <value>
+                <fullName>Mobile Food – Food Vehicle</fullName>
+                <default>false</default>
+                <label>Mobile Food – Food Vehicle</label>
+            </value>
+            <value>
+                <fullName>Mobile Food – Food Cart</fullName>
+                <default>false</default>
+                <label>Mobile Food – Food Cart</label>
+            </value>
+            <value>
+                <fullName>Commissary</fullName>
+                <default>false</default>
+                <label>Commissary</label>
+            </value>
+            <value>
+                <fullName>Public Pool/Spa</fullName>
+                <default>false</default>
+                <label>Public Pool/Spa</label>
+            </value>
+            <value>
+                <fullName>Cross Connections/Recycled Water</fullName>
+                <default>false</default>
+                <label>Cross Connections/Recycled Water</label>
+            </value>
+            <value>
+                <fullName>Sewage Disposal System</fullName>
+                <default>false</default>
+                <label>Sewage Disposal System</label>
+            </value>
+            <value>
+                <fullName>Low Impact Development</fullName>
+                <default>false</default>
+                <label>Low Impact Development</label>
+            </value>
+            <value>
+                <fullName>Tattoo</fullName>
+                <default>false</default>
+                <label>Tattoo</label>
+            </value>
+            <value>
+                <fullName>Permanent Makeup</fullName>
+                <default>false</default>
+                <label>Permanent Makeup</label>
+            </value>
+            <value>
+                <fullName>Body Piercing</fullName>
+                <default>false</default>
+                <label>Body Piercing</label>
+            </value>
+            <value>
+                <fullName>Manufacturing</fullName>
+                <default>false</default>
+                <label>Manufacturing</label>
+            </value>
+            <value>
+                <fullName>Dispensary</fullName>
+                <default>false</default>
+                <label>Dispensary</label>
+            </value>
+            <value>
+                <fullName>Cultivation</fullName>
+                <default>false</default>
+                <label>Cultivation</label>
+            </value>
+            <value>
+                <fullName>Microbusiness</fullName>
+                <default>false</default>
+                <label>Microbusiness</label>
+            </value>
+            <value>
+                <fullName>Tobacco Retail Permit</fullName>
+                <default>false</default>
+                <label>Tobacco Retail Permit</label>
+            </value>
+            <value>
+                <fullName>Garment</fullName>
+                <default>false</default>
+                <label>Garment</label>
+            </value>
+            <value>
+                <fullName>Laundromat</fullName>
+                <default>false</default>
+                <label>Laundromat</label>
+            </value>
+            <value>
+                <fullName>Dry Cleaners</fullName>
+                <default>false</default>
+                <label>Dry Cleaners</label>
+            </value>
+            <value>
+                <fullName>Medical Waste</fullName>
+                <default>false</default>
+                <label>Medical Waste</label>
+            </value>
+            <value>
+                <fullName>Health Spa</fullName>
+                <default>false</default>
+                <label>Health Spa</label>
+            </value>
+            <value>
+                <fullName>Massage</fullName>
+                <default>false</default>
+                <label>Massage</label>
+            </value>
+            <value>
+                <fullName>Emergency Response</fullName>
+                <default>false</default>
+                <label>Emergency Response</label>
+            </value>
+            <value>
+                <fullName>MEHKO – Micro Enterprise Home Kitchen</fullName>
+                <default>false</default>
+                <label>MEHKO – Micro Enterprise Home Kitchen</label>
+            </value>
+            <value>
+                <fullName>Cottage Food Operations – Class A</fullName>
+                <default>false</default>
+                <label>Cottage Food Operations – Class A</label>
+            </value>
+            <value>
+                <fullName>Cottage Food Operations – Class B</fullName>
+                <default>false</default>
+                <label>Cottage Food Operations – Class B</label>
+            </value>
+            <value>
+                <fullName>Temp Food</fullName>
+                <default>false</default>
+                <label>Temp Food</label>
+            </value>
+            <value>
+                <fullName>Annual Soft Serve Health Permit</fullName>
+                <default>false</default>
+                <label>Annual Soft Serve Health Permit</label>
+            </value>
+            <value>
+                <fullName>Fire Access</fullName>
+                <default>false</default>
+                <label>Fire Access</label>
+            </value>
+            <value>
+                <fullName>Fire Alarm</fullName>
+                <default>false</default>
+                <label>Fire Alarm</label>
+            </value>
+            <value>
+                <fullName>Booth</fullName>
+                <default>false</default>
+                <label>Booth</label>
+            </value>
+            <value>
+                <fullName>Hood Suppression System</fullName>
+                <default>false</default>
+                <label>Hood Suppression System</label>
+            </value>
+            <value>
+                <fullName>Misc</fullName>
+                <default>false</default>
+                <label>Misc</label>
+            </value>
+            <value>
+                <fullName>Fire Pump</fullName>
+                <default>false</default>
+                <label>Fire Pump</label>
+            </value>
+            <value>
+                <fullName>Standpipe</fullName>
+                <default>false</default>
+                <label>Standpipe</label>
+            </value>
+            <value>
+                <fullName>Sprinkler System</fullName>
+                <default>false</default>
+                <label>Sprinkler System</label>
+            </value>
+            <value>
+                <fullName>Suppression</fullName>
+                <default>false</default>
+                <label>Suppression</label>
+            </value>
+            <value>
+                <fullName>Tanks</fullName>
+                <default>false</default>
+                <label>Tanks</label>
+            </value>
+            <value>
+                <fullName>Removal</fullName>
+                <default>false</default>
+                <label>Removal</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

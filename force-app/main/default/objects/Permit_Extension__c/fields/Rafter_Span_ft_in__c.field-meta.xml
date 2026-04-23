@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rafter_Span_ft_in__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Horizontal rafter span in feet and/or inches per Table 2*:</inlineHelpText>
+    <label>Rafter Span (ft/in)</label>
+    <length>255</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

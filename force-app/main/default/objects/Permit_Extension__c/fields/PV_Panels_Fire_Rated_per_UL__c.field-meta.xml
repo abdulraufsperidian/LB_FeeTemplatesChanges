@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PV_Panels_Fire_Rated_per_UL__c</fullName>
+    <inlineHelpText>Solar PV installed over open grid framing or noncombustible deck (e.g., roof coverings consisting of
+ferrous, non-ferrous, copper, aluminum and/or other similar metal sheets or shingles) will have panels
+tested, listed and labeled with a fire type rating in accordance with UL 1703 or with both UL 61730-1
+and UL 61730-2; panels marked “not fire rated” will not be installed on elevated PV support structures;
+OR is not installed over open grid framing or noncombustible deck [CRC R324.8.1]</inlineHelpText>
+    <label>PV Panels Fire-Rated per UL</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Repairs_and_or_Replacements__c</fullName>
+    <label>Repairs and/or Replacements</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Interior Sanitary Piping</fullName>
+                <default>false</default>
+                <label>Interior Sanitary Piping</label>
+            </value>
+            <value>
+                <fullName>Interior Water Piping</fullName>
+                <default>false</default>
+                <label>Interior Water Piping</label>
+            </value>
+            <value>
+                <fullName>Water Equipment - backflow preventer pressure regulator</fullName>
+                <default>false</default>
+                <label>Water Equipment - backflow preventer pressure regulator</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

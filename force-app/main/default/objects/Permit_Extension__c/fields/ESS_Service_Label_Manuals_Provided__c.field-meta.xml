@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ESS_Service_Label_Manuals_Provided__c</fullName>
+    <inlineHelpText>ESS will have a label placed on it containing the contact information for the qualified maintenance and service provided; and a copy of the manufacturer’s installation, operation, maintenance and decommissioning instructions will be provided to the owner or placed in a conspicuous location near the ESS</inlineHelpText>
+    <label>ESS Service Label + Manuals Provided</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

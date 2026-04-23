@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__Construction_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Primary structure material type.</description>
+    <label>Construction Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>I - Fire Resistive Non-Combustible</fullName>
+                <default>false</default>
+                <label>I - Fire Resistive Non-Combustible</label>
+            </value>
+            <value>
+                <fullName>IA - Fire Resistive Non-Combustible (High-rise)</fullName>
+                <default>false</default>
+                <label>IA - Fire Resistive Non-Combustible (High-rise)</label>
+            </value>
+            <value>
+                <fullName>IB - Fire Resistive Non-Combustible (Mid-rise)</fullName>
+                <default>false</default>
+                <label>IB - Fire Resistive Non-Combustible (Mid-rise)</label>
+            </value>
+            <value>
+                <fullName>IIA - Protected Non-Combustible</fullName>
+                <default>false</default>
+                <label>IIA - Protected Non-Combustible</label>
+            </value>
+            <value>
+                <fullName>IIB - Unprotected Non-Combustible</fullName>
+                <default>false</default>
+                <label>IIB - Unprotected Non-Combustible</label>
+            </value>
+            <value>
+                <fullName>IIIA - Ordinary Protected Combustible</fullName>
+                <default>false</default>
+                <label>IIIA - Ordinary Protected Combustible</label>
+            </value>
+            <value>
+                <fullName>IIIB - Ordinary Unprotected Combustible</fullName>
+                <default>false</default>
+                <label>IIIB - Ordinary Unprotected Combustible</label>
+            </value>
+            <value>
+                <fullName>IV - Heavy Timber</fullName>
+                <default>false</default>
+                <label>IV - Heavy Timber</label>
+            </value>
+            <value>
+                <fullName>VA - Protected Wood Frame</fullName>
+                <default>false</default>
+                <label>VA - Protected Wood Frame</label>
+            </value>
+            <value>
+                <fullName>VB - Unprotected Wood Frame</fullName>
+                <default>false</default>
+                <label>VB - Unprotected Wood Frame</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

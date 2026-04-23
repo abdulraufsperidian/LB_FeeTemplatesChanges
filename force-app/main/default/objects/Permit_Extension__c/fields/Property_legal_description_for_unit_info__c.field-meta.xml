@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Property_legal_description_for_unit_info__c</fullName>
+    <inlineHelpText>Legal description of real property included in the operating unit upon which operations under this permit will be
+conducted.</inlineHelpText>
+    <label>Property legal description for unit info</label>
+    <length>32768</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

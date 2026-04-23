@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Approved_City_of_Long_Beach_Vendors__c</fullName>
+    <label>Approved City of Long Beach Vendors</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Storage Bin - 1-800-Pack-Rat</fullName>
+                <default>false</default>
+                <label>Storage Bin - 1-800-Pack-Rat</label>
+            </value>
+            <value>
+                <fullName>Storage Bin - ABF Freight Systems (U-pack or U-move it)</fullName>
+                <default>false</default>
+                <label>Storage Bin - ABF Freight Systems (U-pack or U-move it)</label>
+            </value>
+            <value>
+                <fullName>Storage Bin - Haul Away Storage (CR&amp;amp;R Incorporated)</fullName>
+                <default>false</default>
+                <label>Storage Bin - Haul Away Storage (CR&amp;amp;R Incorporated)</label>
+            </value>
+            <value>
+                <fullName>Storage Bin - Mobile Mini Incorporated</fullName>
+                <default>false</default>
+                <label>Storage Bin - Mobile Mini Incorporated</label>
+            </value>
+            <value>
+                <fullName>Storage Bin - PODS</fullName>
+                <default>false</default>
+                <label>Storage Bin - PODS</label>
+            </value>
+            <value>
+                <fullName>Storage Bin - SMARTBOX of LA (R&amp;amp;F Rolapp Enterprise Incorporated)</fullName>
+                <default>false</default>
+                <label>Storage Bin - SMARTBOX of LA (R&amp;amp;F Rolapp Enterprise Incorporated)</label>
+            </value>
+            <value>
+                <fullName>Storage Bin - StorageContainer.com</fullName>
+                <default>false</default>
+                <label>Storage Bin - StorageContainer.com</label>
+            </value>
+            <value>
+                <fullName>Storage Bin - U-Haul/Amerco (U-Haul of Los Angeles South - UBOX)</fullName>
+                <default>false</default>
+                <label>Storage Bin - U-Haul/Amerco (U-Haul of Los Angeles South - UBOX)</label>
+            </value>
+            <value>
+                <fullName>Storage Bin - United Pacific Waste (UPW)</fullName>
+                <default>false</default>
+                <label>Storage Bin - United Pacific Waste (UPW)</label>
+            </value>
+            <value>
+                <fullName>Dumpster Bin - A-Rent-A-Bin/Serv-Wel Disposal &amp;amp; Recycling</fullName>
+                <default>false</default>
+                <label>Dumpster Bin - A-Rent-A-Bin/Serv-Wel Disposal &amp;amp; Recycling</label>
+            </value>
+            <value>
+                <fullName>Dumpster Bin - Athens Services/Arakelian Enterprises</fullName>
+                <default>false</default>
+                <label>Dumpster Bin - Athens Services/Arakelian Enterprises</label>
+            </value>
+            <value>
+                <fullName>Dumpster Bin - CalMet Services, Incorporated</fullName>
+                <default>false</default>
+                <label>Dumpster Bin - CalMet Services, Incorporated</label>
+            </value>
+            <value>
+                <fullName>Dumpster Bin - Consolidated Disposal Service (DBA Allied Waste, BFI, Republic Services)</fullName>
+                <default>false</default>
+                <label>Dumpster Bin - Consolidated Disposal Service (DBA Allied Waste, BFI, Republic Services)</label>
+            </value>
+            <value>
+                <fullName>Dumpster Bin - CR&amp;amp;R Incorporated</fullName>
+                <default>false</default>
+                <label>Dumpster Bin - CR&amp;amp;R Incorporated</label>
+            </value>
+            <value>
+                <fullName>Dumpster Bin - EDCO Waste Services</fullName>
+                <default>false</default>
+                <label>Dumpster Bin - EDCO Waste Services</label>
+            </value>
+            <value>
+                <fullName>Dumpster Bin - Haul Away Rubbish Service</fullName>
+                <default>false</default>
+                <label>Dumpster Bin - Haul Away Rubbish Service</label>
+            </value>
+            <value>
+                <fullName>Dumpster Bin - Universal Waste Systems (UWS, Nu-Way Roll Off Specialty Bins)</fullName>
+                <default>false</default>
+                <label>Dumpster Bin - Universal Waste Systems (UWS, Nu-Way Roll Off Specialty Bins)</label>
+            </value>
+            <value>
+                <fullName>Dumpster Bin - Waste Management</fullName>
+                <default>false</default>
+                <label>Dumpster Bin - Waste Management</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

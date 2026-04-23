@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Location_is_within__c</fullName>
+    <label>Location is within</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>An Enclosure</fullName>
+                <default>false</default>
+                <label>An Enclosure</label>
+            </value>
+            <value>
+                <fullName>The Attic</fullName>
+                <default>false</default>
+                <label>The Attic</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

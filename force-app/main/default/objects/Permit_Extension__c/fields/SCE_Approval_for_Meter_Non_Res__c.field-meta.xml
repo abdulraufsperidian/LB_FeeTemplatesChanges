@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SCE_Approval_for_Meter_Non_Res__c</fullName>
+    <inlineHelpText>Utility provider’s (SCE) notification/approval will be provided/obtained where a new, upgrade, relocated,
+or dedicated electric meter is required prior to or part of the EVSE installation</inlineHelpText>
+    <label>SCE Approval for Meter (Non-Res)</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

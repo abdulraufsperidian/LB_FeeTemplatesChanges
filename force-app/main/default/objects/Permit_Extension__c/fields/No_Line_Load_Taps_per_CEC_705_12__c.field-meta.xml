@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_Line_Load_Taps_per_CEC_705_12__c</fullName>
+    <inlineHelpText>Installation will not have a line side tap (GMA is acceptable) or will not have a Load-Side Source
+Connections: Feeders/Taps [CEC 705.12(A) and (B)]</inlineHelpText>
+    <label>No Line/Load Taps per CEC 705.12</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

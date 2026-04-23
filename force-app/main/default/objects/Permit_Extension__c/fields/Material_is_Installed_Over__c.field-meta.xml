@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Material_is_Installed_Over__c</fullName>
+    <label>Material is Installed Over</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Solid Sheathing</fullName>
+                <default>false</default>
+                <label>Solid Sheathing</label>
+            </value>
+            <value>
+                <fullName>Max 1 existing layer of built-up roofing that was installed over a solid sheathing</fullName>
+                <default>false</default>
+                <label>Max 1 existing layer of built-up roofing that was installed over a solid sheathing</label>
+            </value>
+            <value>
+                <fullName>Max</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Max</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

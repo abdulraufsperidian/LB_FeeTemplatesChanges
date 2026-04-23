@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Arterial_Street__c</fullName>
+    <label>Arterial Street</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>N/A</fullName>
+                <default>false</default>
+                <label>N/A</label>
+            </value>
+            <value>
+                <fullName>Alamitos Avenue</fullName>
+                <default>false</default>
+                <label>Alamitos Avenue</label>
+            </value>
+            <value>
+                <fullName>Anaheim Street</fullName>
+                <default>false</default>
+                <label>Anaheim Street</label>
+            </value>
+            <value>
+                <fullName>Artesia Boulevard</fullName>
+                <default>false</default>
+                <label>Artesia Boulevard</label>
+            </value>
+            <value>
+                <fullName>Atherton Street</fullName>
+                <default>false</default>
+                <label>Atherton Street</label>
+            </value>
+            <value>
+                <fullName>Atlantic Avenue</fullName>
+                <default>false</default>
+                <label>Atlantic Avenue</label>
+            </value>
+            <value>
+                <fullName>Bellflower Boulevard</fullName>
+                <default>false</default>
+                <label>Bellflower Boulevard</label>
+            </value>
+            <value>
+                <fullName>Bloomfield Avenue</fullName>
+                <default>false</default>
+                <label>Bloomfield Avenue</label>
+            </value>
+            <value>
+                <fullName>Broadway</fullName>
+                <default>false</default>
+                <label>Broadway</label>
+            </value>
+            <value>
+                <fullName>Carson Street</fullName>
+                <default>false</default>
+                <label>Carson Street</label>
+            </value>
+            <value>
+                <fullName>Cherry Avenue</fullName>
+                <default>false</default>
+                <label>Cherry Avenue</label>
+            </value>
+            <value>
+                <fullName>Clark Avenue</fullName>
+                <default>false</default>
+                <label>Clark Avenue</label>
+            </value>
+            <value>
+                <fullName>Del Amo Boulevard</fullName>
+                <default>false</default>
+                <label>Del Amo Boulevard</label>
+            </value>
+            <value>
+                <fullName>Harbor Scenic Drive</fullName>
+                <default>false</default>
+                <label>Harbor Scenic Drive</label>
+            </value>
+            <value>
+                <fullName>Lakewood Boulevard</fullName>
+                <default>false</default>
+                <label>Lakewood Boulevard</label>
+            </value>
+            <value>
+                <fullName>Livingston Drive</fullName>
+                <default>false</default>
+                <label>Livingston Drive</label>
+            </value>
+            <value>
+                <fullName>Long Beach Boulevard</fullName>
+                <default>false</default>
+                <label>Long Beach Boulevard</label>
+            </value>
+            <value>
+                <fullName>Los Coyotes Diagonal</fullName>
+                <default>false</default>
+                <label>Los Coyotes Diagonal</label>
+            </value>
+            <value>
+                <fullName>Magnolia Avenue</fullName>
+                <default>false</default>
+                <label>Magnolia Avenue</label>
+            </value>
+            <value>
+                <fullName>Norwalk Boulevard</fullName>
+                <default>false</default>
+                <label>Norwalk Boulevard</label>
+            </value>
+            <value>
+                <fullName>Ocean Boulevard</fullName>
+                <default>false</default>
+                <label>Ocean Boulevard</label>
+            </value>
+            <value>
+                <fullName>Pacific Avenue</fullName>
+                <default>false</default>
+                <label>Pacific Avenue</label>
+            </value>
+            <value>
+                <fullName>Pacific Place</fullName>
+                <default>false</default>
+                <label>Pacific Place</label>
+            </value>
+            <value>
+                <fullName>Palo Verde Avenue</fullName>
+                <default>false</default>
+                <label>Palo Verde Avenue</label>
+            </value>
+            <value>
+                <fullName>Paramount Boulevard</fullName>
+                <default>false</default>
+                <label>Paramount Boulevard</label>
+            </value>
+            <value>
+                <fullName>Pine Avenue</fullName>
+                <default>false</default>
+                <label>Pine Avenue</label>
+            </value>
+            <value>
+                <fullName>Redondo Avenue</fullName>
+                <default>false</default>
+                <label>Redondo Avenue</label>
+            </value>
+            <value>
+                <fullName>Santa Fe Avenue</fullName>
+                <default>false</default>
+                <label>Santa Fe Avenue</label>
+            </value>
+            <value>
+                <fullName>Shoreline Drive</fullName>
+                <default>false</default>
+                <label>Shoreline Drive</label>
+            </value>
+            <value>
+                <fullName>South Street</fullName>
+                <default>false</default>
+                <label>South Street</label>
+            </value>
+            <value>
+                <fullName>Spring Street</fullName>
+                <default>false</default>
+                <label>Spring Street</label>
+            </value>
+            <value>
+                <fullName>Studebaker Road</fullName>
+                <default>false</default>
+                <label>Studebaker Road</label>
+            </value>
+            <value>
+                <fullName>Wardlow Road</fullName>
+                <default>false</default>
+                <label>Wardlow Road</label>
+            </value>
+            <value>
+                <fullName>Willow Street</fullName>
+                <default>false</default>
+                <label>Willow Street</label>
+            </value>
+            <value>
+                <fullName>2nd Street (Livingstone Drive to the east City limit)</fullName>
+                <default>false</default>
+                <label>2nd Street (Livingstone Drive to the east City limit)</label>
+            </value>
+            <value>
+                <fullName>3rd Street (710 Freeway off-ramp to Alamitos Avenue)</fullName>
+                <default>false</default>
+                <label>3rd Street (710 Freeway off-ramp to Alamitos Avenue)</label>
+            </value>
+            <value>
+                <fullName>4th Street (Alamitos Avenue to Appian Way)</fullName>
+                <default>false</default>
+                <label>4th Street (Alamitos Avenue to Appian Way)</label>
+            </value>
+            <value>
+                <fullName>6th Street (710 Freeway off-ramp to Alamitos Avenue)</fullName>
+                <default>false</default>
+                <label>6th Street (710 Freeway off-ramp to Alamitos Avenue)</label>
+            </value>
+            <value>
+                <fullName>7th Street</fullName>
+                <default>false</default>
+                <label>7th Street</label>
+            </value>
+            <value>
+                <fullName>10th Street (Magnolia to Federation Drive)</fullName>
+                <default>false</default>
+                <label>10th Street (Magnolia to Federation Drive)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

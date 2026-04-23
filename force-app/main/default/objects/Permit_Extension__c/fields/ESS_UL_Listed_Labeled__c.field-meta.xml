@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ESS_UL_Listed_Labeled__c</fullName>
+    <inlineHelpText>ESS will be listed and labeled per UL 9540; marked and labeled per CEC 110.21(B) and provided with
+a permanent plaque or directory denoting all electrical power sources on or in the premises and system
+disconnecting means at each service equipment location and at locations of all electric power
+production sources capable of being interconnected [CRC R328.2, CEC 706.21]</inlineHelpText>
+    <label>ESS UL Listed &amp; Labeled</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

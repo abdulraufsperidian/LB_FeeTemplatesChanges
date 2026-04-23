@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Facility_Without_Existing_EVCS__c</fullName>
+    <inlineHelpText>EVCS will be installed at an existing facility that DO NOT have any existing EVCS and thus not within
+the scope of CBC Section 11B-812 per CBC Section 11B-228.3.1.1</inlineHelpText>
+    <label>Facility Without Existing EVCS</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

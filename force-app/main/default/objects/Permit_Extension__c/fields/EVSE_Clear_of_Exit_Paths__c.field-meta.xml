@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>EVSE_Clear_of_Exit_Paths__c</fullName>
+    <inlineHelpText>EVSE will be located in such a way that it will not obstruct, impede, reduce or project into an existing
+path of travel to an exit or exit door</inlineHelpText>
+    <label>EVSE Clear of Exit Paths</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

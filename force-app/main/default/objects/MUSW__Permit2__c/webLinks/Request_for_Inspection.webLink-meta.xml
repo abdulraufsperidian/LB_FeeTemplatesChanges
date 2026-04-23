@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Request_for_Inspection</fullName>
+    <availability>online</availability>
+    <displayType>button</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>Request for Inspection</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <url>/flow/LB_Request_Inspection_Screen_Flow?Permit_Id={!MUSW__Permit2__c.Id}&amp;retURL=/{!MUSW__Permit2__c.Id}</url>
+</WebLink>

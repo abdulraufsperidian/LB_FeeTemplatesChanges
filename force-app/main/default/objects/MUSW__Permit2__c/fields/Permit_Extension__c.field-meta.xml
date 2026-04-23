@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Permit_Extension__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>All permit additional information could be found here.</description>
+    <inlineHelpText>All permit additional information could be found here.</inlineHelpText>
+    <label>Permit Extension</label>
+    <referenceTo>Permit_Extension__c</referenceTo>
+    <relationshipLabel>Permits</relationshipLabel>
+    <relationshipName>Permits</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

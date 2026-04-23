@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PV_ESS_UL_Listed_Labeled__c</fullName>
+    <inlineHelpText>Solar PV’s panels, inverters, rapid shutdown, and racking systems will be listed and labeled in
+accordance to UL 1703 or with both UL 61730-1 and UL 61730-2, UL 1741 and UL 2703 [CRC
+R324.3.1]</inlineHelpText>
+    <label>PV/ESS UL Listed &amp; Labeled</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ventilation_Rules_Non_Residential__c</fullName>
+    <inlineHelpText>Where EVSE is used in an indoor enclosed space, ventilation is not required for EVSE marked by the
+Manufacturer as “Ventilation Not Required” OR EVSE marked by the Manufacturer as “Ventilation
+Required” will be provided with a ventilation system for intake supply air and vent the exhaust to the
+outdoor per CEC 625.52 and CBC 406.9.2</inlineHelpText>
+    <label>Ventilation Rules – Non Residential</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

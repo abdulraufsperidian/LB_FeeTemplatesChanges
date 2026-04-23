@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specify_Roof_Plane_Placement__c</fullName>
+    <label>Specify Roof Plane Placement</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>On the same roof plane as the Solar PV</fullName>
+                <default>false</default>
+                <label>On the same roof plane as the Solar PV</label>
+            </value>
+            <value>
+                <fullName>On an adjacent roof plane</fullName>
+                <default>false</default>
+                <label>On an adjacent roof plane</label>
+            </value>
+            <value>
+                <fullName>Straddling the same and adjacent roof plane</fullName>
+                <default>false</default>
+                <label>Straddling the same and adjacent roof plane</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

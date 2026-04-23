@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Compliance_Method__c</fullName>
+    <label>Compliance Method</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1. 120% Rule not applicable. The sum of 125% of the power source(s) output circuit current and the</fullName>
+                <default>false</default>
+                <label>1. 120% Rule not applicable. The sum of 125% of the power source(s) output circuit current and the</label>
+            </value>
+            <value>
+                <fullName>rating of the overcurrent device protecting the busbar will not exceed the ampacity of the busbar [CEC</fullName>
+                <default>false</default>
+                <label>rating of the overcurrent device protecting the busbar will not exceed the ampacity of the busbar [CEC</label>
+            </value>
+            <value>
+                <fullName>705.12(B)(3)(1)]</fullName>
+                <default>false</default>
+                <label>705.12(B)(3)(1)]</label>
+            </value>
+            <value>
+                <fullName>2. 120% Rule. Where two sources, one a primary power source and the other another power source,</fullName>
+                <default>false</default>
+                <label>2. 120% Rule. Where two sources, one a primary power source and the other another power source,</label>
+            </value>
+            <value>
+                <fullName>are located at opposite ends of a busbar that contain loads, the sum of 125% of the power source(s)</fullName>
+                <default>false</default>
+                <label>are located at opposite ends of a busbar that contain loads, the sum of 125% of the power source(s)</label>
+            </value>
+            <value>
+                <fullName>output circuit current and the rating of the overcurrent device protecting the busbar will not exceed</fullName>
+                <default>false</default>
+                <label>output circuit current and the rating of the overcurrent device protecting the busbar will not exceed</label>
+            </value>
+            <value>
+                <fullName>120% of the ampacity of the busbar [CEC 705.12(B)(3)(2)]&quot;&quot;</fullName>
+                <default>false</default>
+                <label>120% of the ampacity of the busbar [CEC 705.12(B)(3)(2)]&quot;&quot;</label>
+            </value>
+            <value>
+                <fullName>3. 120% Rule not applicable. The sum of the ampere ratings of all overcurrent devices on panelboards,</fullName>
+                <default>false</default>
+                <label>3. 120% Rule not applicable. The sum of the ampere ratings of all overcurrent devices on panelboards,</label>
+            </value>
+            <value>
+                <fullName>both load and supply devices, excluding the rating of the overcurrent device protecting the busbar, shall</fullName>
+                <default>false</default>
+                <label>both load and supply devices, excluding the rating of the overcurrent device protecting the busbar, shall</label>
+            </value>
+            <value>
+                <fullName>not exceed the ampacity of the busbar [CEC705.12(B)(3)(3)]</fullName>
+                <default>false</default>
+                <label>not exceed the ampacity of the busbar [CEC705.12(B)(3)(3)]</label>
+            </value>
+            <value>
+                <fullName>4. 120% Rule for Center Fed Panels. A connection at either end, but not both ends, of a center-fed</fullName>
+                <default>false</default>
+                <label>4. 120% Rule for Center Fed Panels. A connection at either end, but not both ends, of a center-fed</label>
+            </value>
+            <value>
+                <fullName>panelboard in dwellings shall be permitted where the sum of 125% of the power source(s) output circuit</fullName>
+                <default>false</default>
+                <label>panelboard in dwellings shall be permitted where the sum of 125% of the power source(s) output circuit</label>
+            </value>
+            <value>
+                <fullName>current and the rating of the overcurrent device protecting the busbar does not exceed 120% of the</fullName>
+                <default>false</default>
+                <label>current and the rating of the overcurrent device protecting the busbar does not exceed 120% of the</label>
+            </value>
+            <value>
+                <fullName>current rating of the busbar [CEC 705.12(B)(3)(4)]</fullName>
+                <default>false</default>
+                <label>current rating of the busbar [CEC 705.12(B)(3)(4)]</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

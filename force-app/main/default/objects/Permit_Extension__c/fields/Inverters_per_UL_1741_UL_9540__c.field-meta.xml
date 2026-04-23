@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inverters_per_UL_1741_UL_9540__c</fullName>
+    <inlineHelpText>ESS will be installed per the CEC, will have inverters listed and labeled per UL 1741 (or provided as part of UL 9540 listing); and where ESS will be connected to the utility grid, will only use inverters listed for utility interaction [CRC R328.6, CEC 706.4, CEC 706.5]</inlineHelpText>
+    <label>Inverters per UL 1741 / UL 9540</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

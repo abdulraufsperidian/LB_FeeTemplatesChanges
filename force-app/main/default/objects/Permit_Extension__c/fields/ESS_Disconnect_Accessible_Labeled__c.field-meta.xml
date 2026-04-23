@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ESS_Disconnect_Accessible_Labeled__c</fullName>
+    <inlineHelpText>ESS disconnecting means will be readily accessible, located within sight of the ESS will be lockable open per CEC 110.25, plainly indicate whether it is in the open (off) or closed (on) position and will be permanently marked &quot;&quot;ENERGY STORAGE SYSTEM DISCONNECT&quot;&quot; [CEC 706.15(A) and (C)]</inlineHelpText>
+    <label>ESS Disconnect Accessible &amp; Labeled</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>EVSE_as_per_Manufacturer_1_2_Fam__c</fullName>
+    <inlineHelpText>EVSE will be installed in accordance with the Manufacturer’s installation guideline, must be suitable for
+the environment (indoor vs outdoor), and made available for inspection upon request by City Inspector</inlineHelpText>
+    <label>EVSE as per Manufacturer (1–2 Fam)</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>UL_Listed_EVSE_Multi_Fam_EE1__c</fullName>
+    <inlineHelpText>EVSE and related equipment will be UL listed and marked (or other approved Nationally Recognized
+Testing Laboratory listing and marking) in accordance with UL 2202 and UL 2594 per CBC 406.2.7</inlineHelpText>
+    <label>UL-Listed EVSE (Multi-Fam)</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Yes</fullName>
+                <default>false</default>
+                <label>Yes</label>
+            </value>
+            <value>
+                <fullName>No</fullName>
+                <default>false</default>
+                <label>No</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

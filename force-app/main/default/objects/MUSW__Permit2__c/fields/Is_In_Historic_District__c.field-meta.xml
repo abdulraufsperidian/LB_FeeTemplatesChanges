@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_In_Historic_District__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(ISBLANK(MUSW__Address__r.MUSW__Parcel__r.LB_GIS_Historical_District_Site__c) || ISNULL(MUSW__Address__r.MUSW__Parcel__r.LB_GIS_Historical_District_Site__c)  , &apos;No&apos;, &apos;Yes&apos;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Is In Historic District</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

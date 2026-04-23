@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MWELO_Scope_of_Work__c</fullName>
+    <label>MWELO Scope of Work</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Residential</fullName>
+                <default>false</default>
+                <label>Residential</label>
+            </value>
+            <value>
+                <fullName>Long Beach Water</fullName>
+                <default>false</default>
+                <label>Long Beach Water</label>
+            </value>
+            <value>
+                <fullName>Potable</fullName>
+                <default>false</default>
+                <label>Potable</label>
+            </value>
+            <value>
+                <fullName>Non-Residential</fullName>
+                <default>false</default>
+                <label>Non-Residential</label>
+            </value>
+            <value>
+                <fullName>Other Water Provider</fullName>
+                <default>false</default>
+                <label>Other Water Provider</label>
+            </value>
+            <value>
+                <fullName>New Installatin</fullName>
+                <default>false</default>
+                <label>New Installatin</label>
+            </value>
+            <value>
+                <fullName>Well</fullName>
+                <default>false</default>
+                <label>Well</label>
+            </value>
+            <value>
+                <fullName>Perscriptive</fullName>
+                <default>false</default>
+                <label>Perscriptive</label>
+            </value>
+            <value>
+                <fullName>Rehabilitation</fullName>
+                <default>false</default>
+                <label>Rehabilitation</label>
+            </value>
+            <value>
+                <fullName>Combination</fullName>
+                <default>false</default>
+                <label>Combination</label>
+            </value>
+            <value>
+                <fullName>Performance</fullName>
+                <default>false</default>
+                <label>Performance</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

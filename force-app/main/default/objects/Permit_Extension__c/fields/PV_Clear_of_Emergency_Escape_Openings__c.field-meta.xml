@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PV_Clear_of_Emergency_Escape_Openings__c</fullName>
+    <inlineHelpText>Panels and modules will not be placed on the portion of the roof that is below an emergency escape
+and rescue opening(s) (e.g., bedroom windows or doors) AND will provide a pathway ≥ 36” wide to the
+emergency escape and rescue opening(s) [CRC R324.6.3]</inlineHelpText>
+    <label>PV Clear of Emergency Escape Openings</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

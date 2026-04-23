@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specify_Fire_Detection__c</fullName>
+    <label>Specify Fire Detection</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1. A listed smoke alarm will be installed per CRC R314</fullName>
+                <default>false</default>
+                <label>1. A listed smoke alarm will be installed per CRC R314</label>
+            </value>
+            <value>
+                <fullName>2. A listed heat alarm interconnected to the smoke alarm will be install (only where a smoke alarm cannot be installed based on its listing)</fullName>
+                <default>false</default>
+                <label>2. A listed heat alarm interconnected to the smoke alarm will be install (only where a smoke alarm cannot be installed based on its listing)</label>
+            </value>
+            <value>
+                <fullName>3. Fire detection is not required as the installation is to a detached garage, on the exterior wall or is in an outdoor location</fullName>
+                <default>false</default>
+                <label>3. Fire detection is not required as the installation is to a detached garage, on the exterior wall or is in an outdoor location</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

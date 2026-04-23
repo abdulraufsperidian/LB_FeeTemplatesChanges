@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>EVCS_Won_t_Obstruct_Fire_Access__c</fullName>
+    <inlineHelpText>EVCS will be located within an existing parking stall or area that will not obstruct, impede or project into
+an existing fire vehicular access lane</inlineHelpText>
+    <label>EVCS Won’t Obstruct Fire Access</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

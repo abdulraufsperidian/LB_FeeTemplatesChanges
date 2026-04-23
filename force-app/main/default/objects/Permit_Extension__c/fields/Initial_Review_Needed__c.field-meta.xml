@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Initial_Review_Needed__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+    OR(
+        /* Provide Weight Of Tile */
+        Provide_weight_of_Tile__c  &gt; 6,
+
+        /* Unit on Grade */
+        AND(
+            ISPICKVAL(Type_of_HVAC_Work__c, &quot;Unit on Grade&quot;),
+            OR(
+                ISPICKVAL(Equipment_not_in_required_frontyard__c, &quot;No&quot;),
+                ISPICKVAL(X3_0_min_from_side_property_line__c, &quot;No&quot;),
+                ISPICKVAL(X3_0_min_from_rear_property_line__c, &quot;No&quot;),
+                ISPICKVAL(Equipment_screened_from_streetview__c, &quot;No&quot;),
+                ISPICKVAL(Equipment_screened_by_solid_panel__c, &quot;No&quot;),
+                ISPICKVAL(Low_maintenance_non_wood_screning__c, &quot;No&quot;)
+            )
+        ),
+        
+        /* Window Mounted AC Unit &amp; Other Equipment and Enclosure */
+        AND(
+            OR(
+                ISPICKVAL(Type_of_HVAC_Work__c, &quot;Window Mounted AC Unit&quot;),
+                ISPICKVAL(Type_of_HVAC_Work__c, &quot;Other Equipment and Enclosure&quot;)
+            ),
+            OR(
+                ISPICKVAL(Equipment_not_in_required_frontyard__c, &quot;No&quot;),
+                ISPICKVAL(X2_6_min_from_side_property_line__c, &quot;No&quot;),
+                ISPICKVAL(X3_0_min_from_rear_property_line__c, &quot;No&quot;),
+                ISPICKVAL(Equipment_screened_from_streetview__c, &quot;No&quot;),
+                ISPICKVAL(Equipment_screened_by_solid_panel__c, &quot;No&quot;),
+                ISPICKVAL(Low_maintenance_non_wood_screning__c, &quot;No&quot;)
+            )
+        )
+    ),
+    &quot;Yes&quot;,
+    &quot;No&quot;
+)</formula>
+    <label>Initial Review Needed</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

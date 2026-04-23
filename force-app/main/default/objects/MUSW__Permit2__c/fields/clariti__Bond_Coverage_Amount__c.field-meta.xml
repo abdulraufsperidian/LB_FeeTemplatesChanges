@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>clariti__Bond_Coverage_Amount__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Specifies the portion of the permit’s required bond amount that is covered by an associated bond.</description>
+    <label>Bond Coverage Amount</label>
+    <precision>11</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

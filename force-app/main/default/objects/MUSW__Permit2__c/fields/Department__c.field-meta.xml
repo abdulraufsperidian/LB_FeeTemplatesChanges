@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Department__c</fullName>
+    <label>Department</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>BS - Express</fullName>
+                <default>false</default>
+                <label>BS - Express</label>
+            </value>
+            <value>
+                <fullName>BS - Plan Review</fullName>
+                <default>false</default>
+                <label>BS - Plan Review</label>
+            </value>
+            <value>
+                <fullName>PW - OTC</fullName>
+                <default>false</default>
+                <label>PW - OTC</label>
+            </value>
+            <value>
+                <fullName>PW - Standard</fullName>
+                <default>false</default>
+                <label>PW - Standard</label>
+            </value>
+            <value>
+                <fullName>Fire</fullName>
+                <default>false</default>
+                <label>Fire</label>
+            </value>
+            <value>
+                <fullName>Fire OTC</fullName>
+                <default>false</default>
+                <label>Fire OTC</label>
+            </value>
+            <value>
+                <fullName>Health Only Review</fullName>
+                <default>false</default>
+                <label>Health Only Review</label>
+            </value>
+            <value>
+                <fullName>Health - BS Plan Review</fullName>
+                <default>false</default>
+                <label>Health - BS Plan Review</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

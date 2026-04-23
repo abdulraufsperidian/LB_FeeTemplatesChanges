@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Comply_with_parking_post_rules__c</fullName>
+    <description>The applicant agrees to abide by LBMC 10.22.120 – Temporary Parking Restrictions. Under LBMC 10.22.120, the posting of No Parking Signs must occur 24 hours prior to the delivery of the storage or dumpster bin.  If No Parking Signs are not posted within the 24-hour time requirement, the No Parking Areas may not be legally enforceable. Additionally, No Parking Signs shall follow the posting guidelines for storage or dumpster bins.</description>
+    <label>Comply with parking post rules</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>I Agree</fullName>
+                <default>false</default>
+                <label>I Agree</label>
+            </value>
+            <value>
+                <fullName>I Disagree</fullName>
+                <default>false</default>
+                <label>I Disagree</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ESS_Installed_in_Approved_Locations__c</fullName>
+    <inlineHelpText>ESS will only be installed in the following locations and provided with a mechanical ventilation per the
+CMC: [CRC R328.4, CRC R328.9]</inlineHelpText>
+    <label>ESS Installed in Approved Locations</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

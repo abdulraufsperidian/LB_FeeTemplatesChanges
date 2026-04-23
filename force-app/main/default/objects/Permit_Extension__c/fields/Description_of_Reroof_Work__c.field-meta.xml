@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Description_of_Reroof_Work__c</fullName>
+    <label>Description of Reroof Work</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>B9 - Re-Roof with Asphalt/Fiberglass Composition Shingles</fullName>
+                <default>false</default>
+                <label>B9 - Re-Roof with Asphalt/Fiberglass Composition Shingles</label>
+            </value>
+            <value>
+                <fullName>B10 - Re-Roof with Built-Up Roofing</fullName>
+                <default>false</default>
+                <label>B10 - Re-Roof with Built-Up Roofing</label>
+            </value>
+            <value>
+                <fullName>Neither Applies</fullName>
+                <default>false</default>
+                <label>Neither Applies</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

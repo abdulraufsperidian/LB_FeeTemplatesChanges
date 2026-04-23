@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCC_Code__c</fullName>
+    <label>FCC Code</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>101 Single-family dwelling</fullName>
+                <default>false</default>
+                <label>101 Single-family dwelling</label>
+            </value>
+            <value>
+                <fullName>102 Condo</fullName>
+                <default>false</default>
+                <label>102 Condo</label>
+            </value>
+            <value>
+                <fullName>103 Duplex</fullName>
+                <default>false</default>
+                <label>103 Duplex</label>
+            </value>
+            <value>
+                <fullName>104 Triplex or Four-plex</fullName>
+                <default>false</default>
+                <label>104 Triplex or Four-plex</label>
+            </value>
+            <value>
+                <fullName>105 Apartment (5 or more units)</fullName>
+                <default>false</default>
+                <label>105 Apartment (5 or more units)</label>
+            </value>
+            <value>
+                <fullName>213 Hotel or Motel</fullName>
+                <default>false</default>
+                <label>213 Hotel or Motel</label>
+            </value>
+            <value>
+                <fullName>318 Amusement or Recreation</fullName>
+                <default>false</default>
+                <label>318 Amusement or Recreation</label>
+            </value>
+            <value>
+                <fullName>319 Church</fullName>
+                <default>false</default>
+                <label>319 Church</label>
+            </value>
+            <value>
+                <fullName>320 Industrial or Warehouse</fullName>
+                <default>false</default>
+                <label>320 Industrial or Warehouse</label>
+            </value>
+            <value>
+                <fullName>321 Garage or Carport (private)</fullName>
+                <default>false</default>
+                <label>321 Garage or Carport (private)</label>
+            </value>
+            <value>
+                <fullName>322 Auto Repair, Gasoline, or Service Station</fullName>
+                <default>false</default>
+                <label>322 Auto Repair, Gasoline, or Service Station</label>
+            </value>
+            <value>
+                <fullName>323 Hospital or Institutional</fullName>
+                <default>false</default>
+                <label>323 Hospital or Institutional</label>
+            </value>
+            <value>
+                <fullName>324 Bank, Office, or Professional Building</fullName>
+                <default>false</default>
+                <label>324 Bank, Office, or Professional Building</label>
+            </value>
+            <value>
+                <fullName>325 Public Works or Utility Building</fullName>
+                <default>false</default>
+                <label>325 Public Works or Utility Building</label>
+            </value>
+            <value>
+                <fullName>326 School</fullName>
+                <default>false</default>
+                <label>326 School</label>
+            </value>
+            <value>
+                <fullName>327 Mercantile Building or Store</fullName>
+                <default>false</default>
+                <label>327 Mercantile Building or Store</label>
+            </value>
+            <value>
+                <fullName>328 Other Non-Res. Building</fullName>
+                <default>false</default>
+                <label>328 Other Non-Res. Building</label>
+            </value>
+            <value>
+                <fullName>329 Structure other than Building</fullName>
+                <default>false</default>
+                <label>329 Structure other than Building</label>
+            </value>
+            <value>
+                <fullName>434 Add/Alter Dwelling</fullName>
+                <default>false</default>
+                <label>434 Add/Alter Dwelling</label>
+            </value>
+            <value>
+                <fullName>437 Add/Alter Commercial, Industrial, or Other</fullName>
+                <default>false</default>
+                <label>437 Add/Alter Commercial, Industrial, or Other</label>
+            </value>
+            <value>
+                <fullName>438 Add.Alter Garage or Carport</fullName>
+                <default>false</default>
+                <label>438 Add.Alter Garage or Carport</label>
+            </value>
+            <value>
+                <fullName>645 Demo Single Family Dwelling</fullName>
+                <default>false</default>
+                <label>645 Demo Single Family Dwelling</label>
+            </value>
+            <value>
+                <fullName>646 Demo Duplex</fullName>
+                <default>false</default>
+                <label>646 Demo Duplex</label>
+            </value>
+            <value>
+                <fullName>647 Demo Triplex or Four-plex</fullName>
+                <default>false</default>
+                <label>647 Demo Triplex or Four-plex</label>
+            </value>
+            <value>
+                <fullName>648 Demo Apartment (5 or more units)</fullName>
+                <default>false</default>
+                <label>648 Demo Apartment (5 or more units)</label>
+            </value>
+            <value>
+                <fullName>649 Demo Non-Residential</fullName>
+                <default>false</default>
+                <label>649 Demo Non-Residential</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

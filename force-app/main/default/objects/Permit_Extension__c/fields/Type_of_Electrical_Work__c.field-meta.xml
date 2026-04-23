@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type_of_Electrical_Work__c</fullName>
+    <label>Type of Electrical Work</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Multi Family Residential Building</fullName>
+                <default>false</default>
+                <label>Multi Family Residential Building</label>
+            </value>
+            <value>
+                <fullName>Non Residential Building</fullName>
+                <default>false</default>
+                <label>Non Residential Building</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

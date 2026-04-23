@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Calc_Weight_Tons_Demolition_Removal__c</fullName>
+    <externalId>false</externalId>
+    <formula>(Square_Footage_of_Project__c *  Lbs_Sq_Ft_Demolition_Removal__c ) / 2000</formula>
+    <label>Calc Weight (Tons): Demolition/Removal</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

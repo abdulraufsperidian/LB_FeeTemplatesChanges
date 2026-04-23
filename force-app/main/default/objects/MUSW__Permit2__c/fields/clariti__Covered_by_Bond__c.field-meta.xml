@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>clariti__Covered_by_Bond__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Indicates whether this permit is covered by an active bond.</description>
+    <formula>IF(ISBLANK(MUSW__Required_Bond_Amount__c), FALSE, clariti__Bond_Coverage_Amount__c &gt;= MUSW__Required_Bond_Amount__c)</formula>
+    <label>Covered by Bond</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

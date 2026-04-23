@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__Status__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Status of the permit as it moves through the business workflow.</description>
+    <label>Status</label>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>MUSW__Phase__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Pending</fullName>
+                <default>false</default>
+                <label>Pending</label>
+            </value>
+            <value>
+                <fullName>In Progress</fullName>
+                <default>true</default>
+                <label>In Progress</label>
+            </value>
+            <value>
+                <fullName>Completed</fullName>
+                <default>false</default>
+                <label>Completed</label>
+            </value>
+            <value>
+                <fullName>Canceled</fullName>
+                <default>false</default>
+                <label>Canceled</label>
+            </value>
+            <value>
+                <fullName>Hold</fullName>
+                <default>false</default>
+                <label>Hold</label>
+            </value>
+            <value>
+                <fullName>Rejected</fullName>
+                <default>false</default>
+                <label>Rejected</label>
+            </value>
+            <value>
+                <fullName>Revision</fullName>
+                <default>false</default>
+                <label>Revision</label>
+            </value>
+            <value>
+                <fullName>Revoked</fullName>
+                <default>false</default>
+                <label>Revoked</label>
+            </value>
+            <value>
+                <fullName>Withdrawn</fullName>
+                <default>false</default>
+                <label>Withdrawn</label>
+            </value>
+            <value>
+                <fullName>SAI</fullName>
+                <default>false</default>
+                <label>SAI</label>
+            </value>
+            <value>
+                <fullName>Approved</fullName>
+                <default>false</default>
+                <label>Approved</label>
+            </value>
+            <value>
+                <fullName>Deferral</fullName>
+                <default>false</default>
+                <label>Deferral</label>
+            </value>
+            <value>
+                <fullName>Tentative Approval</fullName>
+                <default>false</default>
+                <label>Tentative Approval</label>
+            </value>
+            <value>
+                <fullName>Approval</fullName>
+                <default>false</default>
+                <label>Approval</label>
+            </value>
+            <value>
+                <fullName>Final Approval</fullName>
+                <default>false</default>
+                <label>Final Approval</label>
+            </value>
+            <value>
+                <fullName>Approval of the Final Map</fullName>
+                <default>false</default>
+                <label>Approval of the Final Map</label>
+            </value>
+            <value>
+                <fullName>Issued</fullName>
+                <default>false</default>
+                <label>Issued</label>
+            </value>
+            <value>
+                <fullName>In Review</fullName>
+                <default>false</default>
+                <label>In Review</label>
+            </value>
+            <value>
+                <fullName>Submitted</fullName>
+                <default>false</default>
+                <label>Submitted</label>
+            </value>
+            <value>
+                <fullName>Finaled</fullName>
+                <default>false</default>
+                <label>Finaled</label>
+            </value>
+            <value>
+                <fullName>Expired</fullName>
+                <default>false</default>
+                <label>Expired</label>
+            </value>
+            <value>
+                <fullName>Abandoned</fullName>
+                <default>false</default>
+                <label>Abandoned</label>
+            </value>
+            <value>
+                <fullName>Void</fullName>
+                <default>false</default>
+                <label>Void</label>
+            </value>
+            <value>
+                <fullName>Denied</fullName>
+                <default>false</default>
+                <label>Denied</label>
+            </value>
+            <value>
+                <fullName>Fee Payment Pending</fullName>
+                <default>false</default>
+                <label>Fee Payment Pending</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Close Out</controllingFieldValue>
+            <controllingFieldValue>Plan Check Review</controllingFieldValue>
+            <controllingFieldValue>Application</controllingFieldValue>
+            <controllingFieldValue>Issuance</controllingFieldValue>
+            <controllingFieldValue>Inspection</controllingFieldValue>
+            <controllingFieldValue>Initial Review</controllingFieldValue>
+            <controllingFieldValue>Final Review</controllingFieldValue>
+            <valueName>Pending</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close Out</controllingFieldValue>
+            <controllingFieldValue>Plan Check Review</controllingFieldValue>
+            <controllingFieldValue>Application</controllingFieldValue>
+            <controllingFieldValue>Issuance</controllingFieldValue>
+            <controllingFieldValue>Inspection</controllingFieldValue>
+            <controllingFieldValue>Initial Review</controllingFieldValue>
+            <controllingFieldValue>Final Review</controllingFieldValue>
+            <valueName>Completed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close Out</controllingFieldValue>
+            <controllingFieldValue>Pre-Review</controllingFieldValue>
+            <controllingFieldValue>Application</controllingFieldValue>
+            <controllingFieldValue>Review</controllingFieldValue>
+            <valueName>Expired</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close Out</controllingFieldValue>
+            <controllingFieldValue>Pre-Review</controllingFieldValue>
+            <controllingFieldValue>Review</controllingFieldValue>
+            <valueName>Abandoned</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close Out</controllingFieldValue>
+            <valueName>Void</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close Out</controllingFieldValue>
+            <controllingFieldValue>Application</controllingFieldValue>
+            <valueName>Denied</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Plan Check Review</controllingFieldValue>
+            <controllingFieldValue>Application</controllingFieldValue>
+            <controllingFieldValue>Issuance</controllingFieldValue>
+            <controllingFieldValue>Inspection</controllingFieldValue>
+            <controllingFieldValue>Initial Review</controllingFieldValue>
+            <controllingFieldValue>Final Review</controllingFieldValue>
+            <valueName>In Progress</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Initial Review</controllingFieldValue>
+            <controllingFieldValue>Final Review</controllingFieldValue>
+            <valueName>Fee Payment Pending</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>EVSE_Height_per_CEC_625_Non_Res__c</fullName>
+    <inlineHelpText>EVSE coupling means will be mounted at a height not less than 18” (indoor use) OR 24” (outdoor use)
+from the finished floor or grade per CEC 625.50, unless specifically instructed otherwise by the
+Manufacturer’s installation guideline</inlineHelpText>
+    <label>EVSE Height per CEC 625 (Non-Res)</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

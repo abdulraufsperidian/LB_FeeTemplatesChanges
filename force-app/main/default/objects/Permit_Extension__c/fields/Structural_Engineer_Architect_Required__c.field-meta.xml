@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Structural_Engineer_Architect_Required__c</fullName>
+    <inlineHelpText>A registered design professional (e.g., registered architect, licensed civil or structural engineer) will be
+responsible for the structural analysis, design and detailing of the roof to support the Solar PV; structural
+calculations and stamped structural plans are provided</inlineHelpText>
+    <label>Structural Engineer/Architect Required</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>yes_or_no</valueSetName>
+    </valueSet>
+</CustomField>

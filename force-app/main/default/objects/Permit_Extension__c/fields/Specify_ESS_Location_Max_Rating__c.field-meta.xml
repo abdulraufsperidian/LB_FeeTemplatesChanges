@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specify_ESS_Location_Max_Rating__c</fullName>
+    <inlineHelpText>Specify Location for ESS with max aggregate rating</inlineHelpText>
+    <label>Specify ESS Location &amp; Max Rating</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1. within utility closet, basement and storage or utility space (max. 20 kWh for one ESS, max. 38.4 kWh for more than one ESS)</fullName>
+                <default>false</default>
+                <label>1. within utility closet, basement and storage or utility space (max. 20 kWh for one ESS, max. 38.4 kWh for more than one ESS)</label>
+            </value>
+            <value>
+                <fullName>2. in attached or detached garage and detached accessory building/structure (max. 20 kWh for one ESS, max. 38.4 kWh for more than one ESS)</fullName>
+                <default>false</default>
+                <label>2. in attached or detached garage and detached accessory building/structure (max. 20 kWh for one ESS, max. 38.4 kWh for more than one ESS)</label>
+            </value>
+            <value>
+                <fullName>3. on exterior wall (max. 20 kWh for one ESS, max. 38.4 kWh for more than one ESS)</fullName>
+                <default>false</default>
+                <label>3. on exterior wall (max. 20 kWh for one ESS, max. 38.4 kWh for more than one ESS)</label>
+            </value>
+            <value>
+                <fullName>4. outdoor on the ground (max. 20 kWh for one ESS, max. 38.4 kWh for more than one ESS)</fullName>
+                <default>false</default>
+                <label>4. outdoor on the ground (max. 20 kWh for one ESS, max. 38.4 kWh for more than one ESS)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>
