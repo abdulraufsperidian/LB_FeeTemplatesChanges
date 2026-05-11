@@ -13,9 +13,9 @@
     <columns>LAST_UPDATE</columns>
     <filterScope>Everything</filterScope>
     <filters>
-        <field>Department__c</field>
+        <field>MUSW__Type2__c</field>
         <operation>equals</operation>
-        <value>PW - OTC,PW - Standard</value>
+        <value>Dock Construction</value>
     </filters>
     <label>All</label>
 </ListView>

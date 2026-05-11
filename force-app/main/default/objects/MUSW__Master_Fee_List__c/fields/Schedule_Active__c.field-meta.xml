@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Schedule_Active__c</fullName>
+    <formula>AND(OR( ISNULL(Fee_Schedule__c) ,ISNULL( Fee_Schedule__r.Effective_Start_Date__c ),Fee_Schedule__r.Effective_Start_Date__c &lt;= TODAY()),OR( ISNULL( Fee_Schedule__r.Effective_End_Date__c ),Fee_Schedule__r.Effective_End_Date__c &gt;= TODAY()), MUSW__Active__c )</formula>
+    <label>Active Schedule</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

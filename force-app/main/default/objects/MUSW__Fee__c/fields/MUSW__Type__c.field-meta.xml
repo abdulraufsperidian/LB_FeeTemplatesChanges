@@ -1,0 +1,876 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__Type__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The type of fee. Each type may have a different accounting code.</description>
+    <label>Type</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Administration</fullName>
+                <default>false</default>
+                <label>Administration</label>
+            </value>
+            <value>
+                <fullName>Plan Check Filing</fullName>
+                <default>false</default>
+                <label>Plan Check Filing</label>
+            </value>
+            <value>
+                <fullName>Electrical Expedited Plan Check</fullName>
+                <default>false</default>
+                <label>Electrical Expedited Plan Check</label>
+            </value>
+            <value>
+                <fullName>Electrical Plan Check</fullName>
+                <default>false</default>
+                <label>Electrical Plan Check</label>
+            </value>
+            <value>
+                <fullName>PC Surcharge - General Plan Update</fullName>
+                <default>false</default>
+                <label>PC Surcharge - General Plan Update</label>
+            </value>
+            <value>
+                <fullName>PC Surcharge - Technology</fullName>
+                <default>false</default>
+                <label>PC Surcharge - Technology</label>
+            </value>
+            <value>
+                <fullName>Plumbing Permit</fullName>
+                <default>false</default>
+                <label>Plumbing Permit</label>
+            </value>
+            <value>
+                <fullName>Permit Filling</fullName>
+                <default>false</default>
+                <label>Permit Filling</label>
+            </value>
+            <value>
+                <fullName>Records Management and Retention</fullName>
+                <default>false</default>
+                <label>Records Management and Retention</label>
+            </value>
+            <value>
+                <fullName>PM Surcharge - Technology</fullName>
+                <default>false</default>
+                <label>PM Surcharge - Technology</label>
+            </value>
+            <value>
+                <fullName>PM Surcharge - General Plan Update</fullName>
+                <default>false</default>
+                <label>PM Surcharge - General Plan Update</label>
+            </value>
+            <value>
+                <fullName>Sewer Capacity Fee</fullName>
+                <default>false</default>
+                <label>Sewer Capacity Fee</label>
+            </value>
+            <value>
+                <fullName>Mechanical Energy</fullName>
+                <default>false</default>
+                <label>Mechanical Energy</label>
+            </value>
+            <value>
+                <fullName>Mechanical Permit</fullName>
+                <default>false</default>
+                <label>Mechanical Permit</label>
+            </value>
+            <value>
+                <fullName>Plumbing Expedited Plan Check</fullName>
+                <default>false</default>
+                <label>Plumbing Expedited Plan Check</label>
+            </value>
+            <value>
+                <fullName>Plan Check</fullName>
+                <default>false</default>
+                <label>Plan Check</label>
+            </value>
+            <value>
+                <fullName>Mechanical Plan Check</fullName>
+                <default>false</default>
+                <label>Mechanical Plan Check</label>
+            </value>
+            <value>
+                <fullName>Bin Plan Check</fullName>
+                <default>false</default>
+                <label>Bin Plan Check</label>
+            </value>
+            <value>
+                <fullName>Traffic Control Review</fullName>
+                <default>false</default>
+                <label>Traffic Control Review</label>
+            </value>
+            <value>
+                <fullName>Investigation - Mechanical Permit</fullName>
+                <default>false</default>
+                <label>Investigation - Mechanical Permit</label>
+            </value>
+            <value>
+                <fullName>PW Bin Express Permit</fullName>
+                <default>false</default>
+                <label>PW Bin Express Permit</label>
+            </value>
+            <value>
+                <fullName>PW Minot Improvement Permit</fullName>
+                <default>false</default>
+                <label>PW Minor Improvement Permit</label>
+            </value>
+            <value>
+                <fullName>PW Minor Occupancy Fees</fullName>
+                <default>false</default>
+                <label>PW Minor Occupancy Fees</label>
+            </value>
+            <value>
+                <fullName>PW Improvement Plan Review</fullName>
+                <default>false</default>
+                <label>PW Improvement Plan Review</label>
+            </value>
+            <value>
+                <fullName>Regular hours Inspection</fullName>
+                <default>false</default>
+                <label>Regular hours Inspection</label>
+            </value>
+            <value>
+                <fullName>Parking Meter Head Removal Fee</fullName>
+                <default>false</default>
+                <label>Parking Meter Head Removal Fee</label>
+            </value>
+            <value>
+                <fullName>Parking Meter Post Removal Fee</fullName>
+                <default>false</default>
+                <label>Parking Meter Post Removal Fee</label>
+            </value>
+            <value>
+                <fullName>Study Review &amp; Consultation</fullName>
+                <default>false</default>
+                <label>Study Review &amp; Consultation</label>
+            </value>
+            <value>
+                <fullName>Miscellaneous Engineering Review</fullName>
+                <default>false</default>
+                <label>Miscellaneous Engineering Review</label>
+            </value>
+            <value>
+                <fullName>Miscellaneous Public Works Services</fullName>
+                <default>false</default>
+                <label>Miscellaneous Public Works Services</label>
+            </value>
+            <value>
+                <fullName>Extension/Minor Revision</fullName>
+                <default>false</default>
+                <label>Extension/Minor Revision</label>
+            </value>
+            <value>
+                <fullName>Agreement Processing</fullName>
+                <default>false</default>
+                <label>Agreement Processing</label>
+            </value>
+            <value>
+                <fullName>Building Plan check</fullName>
+                <default>false</default>
+                <label>Building Plan check</label>
+            </value>
+            <value>
+                <fullName>Storm Water Plan Check</fullName>
+                <default>false</default>
+                <label>Storm Water Plan Check</label>
+            </value>
+            <value>
+                <fullName>Combo Building Plan Check</fullName>
+                <default>false</default>
+                <label>Combo Building Plan Check</label>
+            </value>
+            <value>
+                <fullName>Soils report</fullName>
+                <default>false</default>
+                <label>Soils report</label>
+            </value>
+            <value>
+                <fullName>Title 24</fullName>
+                <default>false</default>
+                <label>Title 24</label>
+            </value>
+            <value>
+                <fullName>Fire Plan Check</fullName>
+                <default>false</default>
+                <label>Fire Plan Check</label>
+            </value>
+            <value>
+                <fullName>Building Expedited Plan Check</fullName>
+                <default>false</default>
+                <label>Building Expedited Plan Check</label>
+            </value>
+            <value>
+                <fullName>Planning Expedited Plan Check</fullName>
+                <default>false</default>
+                <label>Planning Expedited Plan Check</label>
+            </value>
+            <value>
+                <fullName>Planning Plan Check</fullName>
+                <default>false</default>
+                <label>Planning Plan Check</label>
+            </value>
+            <value>
+                <fullName>C &amp; D Recycling Admin</fullName>
+                <default>false</default>
+                <label>C &amp; D Recycling Admin</label>
+            </value>
+            <value>
+                <fullName>Plan Check Filling</fullName>
+                <default>false</default>
+                <label>Plan Check Filling</label>
+            </value>
+            <value>
+                <fullName>Grading Plan Check</fullName>
+                <default>false</default>
+                <label>Grading Plan Check</label>
+            </value>
+            <value>
+                <fullName>Grading Expedited Plan Check</fullName>
+                <default>false</default>
+                <label>Grading Expedited Plan Check</label>
+            </value>
+            <value>
+                <fullName>MWELO Performance check list (residential/ commercial)</fullName>
+                <default>false</default>
+                <label>MWELO Performance check list (residential/ commercial)</label>
+            </value>
+            <value>
+                <fullName>MWELO Prescriptive checklist 1 to 4 residential units</fullName>
+                <default>false</default>
+                <label>MWELO Prescriptive checklist 1 to 4 residential units</label>
+            </value>
+            <value>
+                <fullName>MWELO Prescriptive checklist for Commercial</fullName>
+                <default>false</default>
+                <label>MWELO Prescriptive checklist for Commercial</label>
+            </value>
+            <value>
+                <fullName>Energy Resources Department</fullName>
+                <default>false</default>
+                <label>Energy Resources Department</label>
+            </value>
+            <value>
+                <fullName>Building Review - Oil Well</fullName>
+                <default>false</default>
+                <label>Building Review - Oil Well</label>
+            </value>
+            <value>
+                <fullName>Lead Test Fee</fullName>
+                <default>false</default>
+                <label>Lead Test Fee</label>
+            </value>
+            <value>
+                <fullName>Public Art</fullName>
+                <default>false</default>
+                <label>Public Art</label>
+            </value>
+            <value>
+                <fullName>After Hours Inspection</fullName>
+                <default>false</default>
+                <label>After Hours Inspection</label>
+            </value>
+            <value>
+                <fullName>Civil Improvement Plan Review</fullName>
+                <default>false</default>
+                <label>Civil Improvement Plan Review</label>
+            </value>
+            <value>
+                <fullName>Wireless Telecommunication Facility</fullName>
+                <default>false</default>
+                <label>Wireless Telecommunication Facility</label>
+            </value>
+            <value>
+                <fullName>Green Building Standards</fullName>
+                <default>false</default>
+                <label>Green Building Standards</label>
+            </value>
+            <value>
+                <fullName>Storm Water</fullName>
+                <default>false</default>
+                <label>Storm Water</label>
+            </value>
+            <value>
+                <fullName>Building Permit</fullName>
+                <default>false</default>
+                <label>Building Permit</label>
+            </value>
+            <value>
+                <fullName>Strong Motion Instrumentation Program</fullName>
+                <default>false</default>
+                <label>Strong Motion Instrumentation Program</label>
+            </value>
+            <value>
+                <fullName>Aboveground Storage Tank Permit</fullName>
+                <default>false</default>
+                <label>Aboveground Storage Tank Permit</label>
+            </value>
+            <value>
+                <fullName>Aboveground Storage Tank Plan Check</fullName>
+                <default>false</default>
+                <label>Aboveground Storage Tank Plan Check</label>
+            </value>
+            <value>
+                <fullName>Accelerated Plan Check</fullName>
+                <default>false</default>
+                <label>Accelerated Plan Check</label>
+            </value>
+            <value>
+                <fullName>Adj Sprinklers Plan Check</fullName>
+                <default>false</default>
+                <label>Adj Sprinklers Plan Check</label>
+            </value>
+            <value>
+                <fullName>Adjust Aboveground Storage Tank Plan Chk</fullName>
+                <default>false</default>
+                <label>Adjust Aboveground Storage Tank Plan Chk</label>
+            </value>
+            <value>
+                <fullName>Adjust AST Piping Plan Check</fullName>
+                <default>false</default>
+                <label>Adjust AST Piping Plan Check</label>
+            </value>
+            <value>
+                <fullName>Adjust Electrical Expedited Plan Check</fullName>
+                <default>false</default>
+                <label>Adjust Electrical Expedited Plan Check</label>
+            </value>
+            <value>
+                <fullName>Adjust Electrical Plan Check - Com</fullName>
+                <default>false</default>
+                <label>Adjust Electrical Plan Check - Com</label>
+            </value>
+            <value>
+                <fullName>Adjust Fire Alarm Systems Plan Check</fullName>
+                <default>false</default>
+                <label>Adjust Fire Alarm Systems Plan Check</label>
+            </value>
+            <value>
+                <fullName>Adjust Fire Construction Plan Check</fullName>
+                <default>false</default>
+                <label>Adjust Fire Construction Plan Check</label>
+            </value>
+            <value>
+                <fullName>Adjust Miscellaneous Plan Check</fullName>
+                <default>false</default>
+                <label>Adjust Miscellaneous Plan Check</label>
+            </value>
+            <value>
+                <fullName>Adjust Spec Fire Exting. Systems Plan Ck</fullName>
+                <default>false</default>
+                <label>Adjust Spec Fire Exting. Systems Plan Ck</label>
+            </value>
+            <value>
+                <fullName>Adjust Sprinklers greater than 20 PlanCk</fullName>
+                <default>false</default>
+                <label>Adjust Sprinklers greater than 20 PlanCk</label>
+            </value>
+            <value>
+                <fullName>Adjust Sprinklers less than 20 Plan Chck</fullName>
+                <default>false</default>
+                <label>Adjust Sprinklers less than 20 Plan Chck</label>
+            </value>
+            <value>
+                <fullName>Adjust Sprinklers less than 20 Plan Chk</fullName>
+                <default>false</default>
+                <label>Adjust Sprinklers less than 20 Plan Chk</label>
+            </value>
+            <value>
+                <fullName>Adjust Standpipe Systems Plan Check</fullName>
+                <default>false</default>
+                <label>Adjust Standpipe Systems Plan Check</label>
+            </value>
+            <value>
+                <fullName>Adjust Underground Storage Tank Plan Ck</fullName>
+                <default>false</default>
+                <label>Adjust Underground Storage Tank Plan Ck</label>
+            </value>
+            <value>
+                <fullName>Adjust UST Monitoring Wells Plan Check</fullName>
+                <default>false</default>
+                <label>Adjust UST Monitoring Wells Plan Check</label>
+            </value>
+            <value>
+                <fullName>AST Piping Permit</fullName>
+                <default>false</default>
+                <label>AST Piping Permit</label>
+            </value>
+            <value>
+                <fullName>AST Piping Plan Check</fullName>
+                <default>false</default>
+                <label>AST Piping Plan Check</label>
+            </value>
+            <value>
+                <fullName>Change of Permittee</fullName>
+                <default>false</default>
+                <label>Change of Permittee</label>
+            </value>
+            <value>
+                <fullName>Code Alternate</fullName>
+                <default>false</default>
+                <label>Code Alternate</label>
+            </value>
+            <value>
+                <fullName>Cracking Tower Permit</fullName>
+                <default>false</default>
+                <label>Cracking Tower Permit</label>
+            </value>
+            <value>
+                <fullName>Cracking Tower Plan Check</fullName>
+                <default>false</default>
+                <label>Cracking Tower Plan Check</label>
+            </value>
+            <value>
+                <fullName>Electrical Overtime Inspection</fullName>
+                <default>false</default>
+                <label>Electrical Overtime Inspection</label>
+            </value>
+            <value>
+                <fullName>Electrical Permit</fullName>
+                <default>false</default>
+                <label>Electrical Permit</label>
+            </value>
+            <value>
+                <fullName>Electrical Plan Check - Commercial</fullName>
+                <default>false</default>
+                <label>Electrical Plan Check - Commercial</label>
+            </value>
+            <value>
+                <fullName>FD Accelerated Plan Check</fullName>
+                <default>false</default>
+                <label>FD Accelerated Plan Check</label>
+            </value>
+            <value>
+                <fullName>FD Fire Expedited Plan Check</fullName>
+                <default>false</default>
+                <label>FD Fire Expedited Plan Check</label>
+            </value>
+            <value>
+                <fullName>FD Fire Permit</fullName>
+                <default>false</default>
+                <label>FD Fire Permit</label>
+            </value>
+            <value>
+                <fullName>FD Fire Plan Check</fullName>
+                <default>false</default>
+                <label>FD Fire Plan Check</label>
+            </value>
+            <value>
+                <fullName>FD NSF Charge</fullName>
+                <default>false</default>
+                <label>FD NSF Charge</label>
+            </value>
+            <value>
+                <fullName>FD Plan Check resub greater or equal 3</fullName>
+                <default>false</default>
+                <label>FD Plan Check resub greater or equal 3</label>
+            </value>
+            <value>
+                <fullName>FD Plan Check revisions</fullName>
+                <default>false</default>
+                <label>FD Plan Check revisions</label>
+            </value>
+            <value>
+                <fullName>FD Pre-Development</fullName>
+                <default>false</default>
+                <label>FD Pre-Development</label>
+            </value>
+            <value>
+                <fullName>Fire Access Permit</fullName>
+                <default>false</default>
+                <label>Fire Access Permit</label>
+            </value>
+            <value>
+                <fullName>Fire Access Plan Check</fullName>
+                <default>false</default>
+                <label>Fire Access Plan Check</label>
+            </value>
+            <value>
+                <fullName>Fire Alarm Systems Permit</fullName>
+                <default>false</default>
+                <label>Fire Alarm Systems Permit</label>
+            </value>
+            <value>
+                <fullName>Fire Alarm Systems Plan Check</fullName>
+                <default>false</default>
+                <label>Fire Alarm Systems Plan Check</label>
+            </value>
+            <value>
+                <fullName>Fire Expedited Plan Check</fullName>
+                <default>false</default>
+                <label>Fire Expedited Plan Check</label>
+            </value>
+            <value>
+                <fullName>Fire Hood Plan Check</fullName>
+                <default>false</default>
+                <label>Fire Hood Plan Check</label>
+            </value>
+            <value>
+                <fullName>Fire Hood System Inspection</fullName>
+                <default>false</default>
+                <label>Fire Hood System Inspection</label>
+            </value>
+            <value>
+                <fullName>Fire Overtime Inspection - DS</fullName>
+                <default>false</default>
+                <label>Fire Overtime Inspection - DS</label>
+            </value>
+            <value>
+                <fullName>Fire Overtime Inspection - Fire</fullName>
+                <default>false</default>
+                <label>Fire Overtime Inspection - Fire</label>
+            </value>
+            <value>
+                <fullName>Fire Permit</fullName>
+                <default>false</default>
+                <label>Fire Permit</label>
+            </value>
+            <value>
+                <fullName>Fire Pumps Permit</fullName>
+                <default>false</default>
+                <label>Fire Pumps Permit</label>
+            </value>
+            <value>
+                <fullName>Fire Pumps Plan Check</fullName>
+                <default>false</default>
+                <label>Fire Pumps Plan Check</label>
+            </value>
+            <value>
+                <fullName>Fire TAC</fullName>
+                <default>false</default>
+                <label>Fire TAC</label>
+            </value>
+            <value>
+                <fullName>Gas 120-6000 Permit</fullName>
+                <default>false</default>
+                <label>Gas 120-6000 Permit</label>
+            </value>
+            <value>
+                <fullName>Gas 120-6000 Plan Check</fullName>
+                <default>false</default>
+                <label>Gas 120-6000 Plan Check</label>
+            </value>
+            <value>
+                <fullName>Gas 6001-12000 Permit</fullName>
+                <default>false</default>
+                <label>Gas 6001-12000 Permit</label>
+            </value>
+            <value>
+                <fullName>Gas 6001-12000 Plan Check</fullName>
+                <default>false</default>
+                <label>Gas 6001-12000 Plan Check</label>
+            </value>
+            <value>
+                <fullName>Gas greater than 12000 Permit</fullName>
+                <default>false</default>
+                <label>Gas greater than 12000 Permit</label>
+            </value>
+            <value>
+                <fullName>Gas greater than 12000 Plan Check</fullName>
+                <default>false</default>
+                <label>Gas greater than 12000 Plan Check</label>
+            </value>
+            <value>
+                <fullName>HazMat not in H Occupancies Permit</fullName>
+                <default>false</default>
+                <label>HazMat not in H Occupancies Permit</label>
+            </value>
+            <value>
+                <fullName>HazMat not in H Occupancies Plan Check</fullName>
+                <default>false</default>
+                <label>HazMat not in H Occupancies Plan Check</label>
+            </value>
+            <value>
+                <fullName>Hazmat Storage H-1 H-2 Permit</fullName>
+                <default>false</default>
+                <label>Hazmat Storage H-1 H-2 Permit</label>
+            </value>
+            <value>
+                <fullName>Hazmat Storage H-1 H-3 Plan Check</fullName>
+                <default>false</default>
+                <label>Hazmat Storage H-1 H-3 Plan Check</label>
+            </value>
+            <value>
+                <fullName>High Piled Storage Permit</fullName>
+                <default>false</default>
+                <label>High Piled Storage Permit</label>
+            </value>
+            <value>
+                <fullName>High Piled Storage Plan Check</fullName>
+                <default>false</default>
+                <label>High Piled Storage Plan Check</label>
+            </value>
+            <value>
+                <fullName>Investigation - Electrical Permit</fullName>
+                <default>false</default>
+                <label>Investigation - Electrical Permit</label>
+            </value>
+            <value>
+                <fullName>Miscellaneous</fullName>
+                <default>false</default>
+                <label>Miscellaneous</label>
+            </value>
+            <value>
+                <fullName>Miscellaneous Plan Check</fullName>
+                <default>false</default>
+                <label>Miscellaneous Plan Check</label>
+            </value>
+            <value>
+                <fullName>NSF Charge</fullName>
+                <default>false</default>
+                <label>NSF Charge</label>
+            </value>
+            <value>
+                <fullName>PC Surcharge - Tanks Technology</fullName>
+                <default>false</default>
+                <label>PC Surcharge - Tanks Technology</label>
+            </value>
+            <value>
+                <fullName>Permit Filing</fullName>
+                <default>false</default>
+                <label>Permit Filing</label>
+            </value>
+            <value>
+                <fullName>Plan Check Resub greater or equal 3 CUPA</fullName>
+                <default>false</default>
+                <label>Plan Check Resub greater or equal 3 CUPA</label>
+            </value>
+            <value>
+                <fullName>Plan Check resub greater than or equal 3</fullName>
+                <default>false</default>
+                <label>Plan Check resub greater than or equal 3</label>
+            </value>
+            <value>
+                <fullName>Plan Check revisions</fullName>
+                <default>false</default>
+                <label>Plan Check revisions</label>
+            </value>
+            <value>
+                <fullName>Plan Check Revisions (CUPA)</fullName>
+                <default>false</default>
+                <label>Plan Check Revisions (CUPA)</label>
+            </value>
+            <value>
+                <fullName>PM Surcharge - Tanks Technology</fullName>
+                <default>false</default>
+                <label>PM Surcharge - Tanks Technology</label>
+            </value>
+            <value>
+                <fullName>Pre-Development</fullName>
+                <default>false</default>
+                <label>Pre-Development</label>
+            </value>
+            <value>
+                <fullName>Reinspection</fullName>
+                <default>false</default>
+                <label>Reinspection</label>
+            </value>
+            <value>
+                <fullName>Reinspection (CUPA)</fullName>
+                <default>false</default>
+                <label>Reinspection (CUPA)</label>
+            </value>
+            <value>
+                <fullName>Smoke Control System Permit</fullName>
+                <default>false</default>
+                <label>Smoke Control System Permit</label>
+            </value>
+            <value>
+                <fullName>Smoke Control System Plan Check</fullName>
+                <default>false</default>
+                <label>Smoke Control System Plan Check</label>
+            </value>
+            <value>
+                <fullName>Special Equipment Permit</fullName>
+                <default>false</default>
+                <label>Special Equipment Permit</label>
+            </value>
+            <value>
+                <fullName>Special Equipment Plan Check</fullName>
+                <default>false</default>
+                <label>Special Equipment Plan Check</label>
+            </value>
+            <value>
+                <fullName>Special Fire Exting. Systems Plan Check</fullName>
+                <default>false</default>
+                <label>Special Fire Exting. Systems Plan Check</label>
+            </value>
+            <value>
+                <fullName>Special Fire Extinguish Systems Permit</fullName>
+                <default>false</default>
+                <label>Special Fire Extinguish Systems Permit</label>
+            </value>
+            <value>
+                <fullName>Special Inspection - Electrical</fullName>
+                <default>false</default>
+                <label>Special Inspection - Electrical</label>
+            </value>
+            <value>
+                <fullName>Special Systems Permit - Other</fullName>
+                <default>false</default>
+                <label>Special Systems Permit - Other</label>
+            </value>
+            <value>
+                <fullName>Special Systems Plan Check - Other</fullName>
+                <default>false</default>
+                <label>Special Systems Plan Check - Other</label>
+            </value>
+            <value>
+                <fullName>Special Systems Permit - VPS</fullName>
+                <default>false</default>
+                <label>Special Systems Permit - VPS</label>
+            </value>
+            <value>
+                <fullName>Special Systems Plan Check - VPS</fullName>
+                <default>false</default>
+                <label>Special Systems Plan Check - VPS</label>
+            </value>
+            <value>
+                <fullName>Sprinklers greater than 20 Permit</fullName>
+                <default>false</default>
+                <label>Sprinklers greater than 20 Permit</label>
+            </value>
+            <value>
+                <fullName>Sprinklers greater than 20 Plan Check</fullName>
+                <default>false</default>
+                <label>Sprinklers greater than 20 Plan Check</label>
+            </value>
+            <value>
+                <fullName>Sprinklers less than 20 Permit</fullName>
+                <default>false</default>
+                <label>Sprinklers less than 20 Permit</label>
+            </value>
+            <value>
+                <fullName>Sprinklers less than 20 Plan Check</fullName>
+                <default>false</default>
+                <label>Sprinklers less than 20 Plan Check</label>
+            </value>
+            <value>
+                <fullName>Sprinklers Permit</fullName>
+                <default>false</default>
+                <label>Sprinklers Permit</label>
+            </value>
+            <value>
+                <fullName>Sprinklers Plan Check</fullName>
+                <default>false</default>
+                <label>Sprinklers Plan Check</label>
+            </value>
+            <value>
+                <fullName>Standpipe Systems Permit</fullName>
+                <default>false</default>
+                <label>Standpipe Systems Permit</label>
+            </value>
+            <value>
+                <fullName>Standpipe Systems Plan Check</fullName>
+                <default>false</default>
+                <label>Standpipe Systems Plan Check</label>
+            </value>
+            <value>
+                <fullName>Undergrnd Fire Protect Piping Plan Check</fullName>
+                <default>false</default>
+                <label>Undergrnd Fire Protect Piping Plan Check</label>
+            </value>
+            <value>
+                <fullName>Undergrnd Fire Protection Piping Permit</fullName>
+                <default>false</default>
+                <label>Undergrnd Fire Protection Piping Permit</label>
+            </value>
+            <value>
+                <fullName>Underground Storage Tank Permit</fullName>
+                <default>false</default>
+                <label>Underground Storage Tank Permit</label>
+            </value>
+            <value>
+                <fullName>Underground Storage Tank Plan Check</fullName>
+                <default>false</default>
+                <label>Underground Storage Tank Plan Check</label>
+            </value>
+            <value>
+                <fullName>UST Monitoring Wells Permit</fullName>
+                <default>false</default>
+                <label>UST Monitoring Wells Permit</label>
+            </value>
+            <value>
+                <fullName>UST Monitoring Wells Plan Check</fullName>
+                <default>false</default>
+                <label>UST Monitoring Wells Plan Check</label>
+            </value>
+            <value>
+                <fullName>UST Piping Permit</fullName>
+                <default>false</default>
+                <label>UST Piping Permit</label>
+            </value>
+            <value>
+                <fullName>UST Piping Plan Check</fullName>
+                <default>false</default>
+                <label>UST Piping Plan Check</label>
+            </value>
+            <value>
+                <fullName>Parking Meter Out of Service Revenue</fullName>
+                <default>false</default>
+                <label>Parking Meter Out of Service Revenue</label>
+            </value>
+            <value>
+                <fullName>Study Review &amp; Consultation Miscellaneous</fullName>
+                <default>false</default>
+                <label>Study Review &amp; Consultation Miscellaneous</label>
+            </value>
+            <value>
+                <fullName>Engineering Review Miscellaneous Public Works Services</fullName>
+                <default>false</default>
+                <label>Engineering Review Miscellaneous Public Works Services</label>
+            </value>
+            <value>
+                <fullName>After-Hour Request Fee</fullName>
+                <default>false</default>
+                <label>After-Hour Request Fee</label>
+            </value>
+            <value>
+                <fullName>General Surcharge</fullName>
+                <default>false</default>
+                <label>General Surcharge</label>
+            </value>
+            <value>
+                <fullName>Technology Surcharge</fullName>
+                <default>false</default>
+                <label>Technology Surcharge</label>
+            </value>
+            <value>
+                <fullName>Fire Facilities Impact - Residential</fullName>
+                <default>false</default>
+                <label>Fire Facilities Impact - Residential</label>
+            </value>
+            <value>
+                <fullName>Park and Rec - Residential</fullName>
+                <default>false</default>
+                <label>Park and Rec - Residential</label>
+            </value>
+            <value>
+                <fullName>Police Facilities Impact - Residential</fullName>
+                <default>false</default>
+                <label>Police Facilities Impact - Residential</label>
+            </value>
+            <value>
+                <fullName>Transportation Imprv - Residential</fullName>
+                <default>false</default>
+                <label>Transportation Imprv - Residential</label>
+            </value>
+            <value>
+                <fullName>Minor Remodel Fee</fullName>
+                <default>false</default>
+                <label>Minor Remodel Fee</label>
+            </value>
+            <value>
+                <fullName>Very Minor Remodel Fee</fullName>
+                <default>false</default>
+                <label>Very Minor Remodel Fee</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

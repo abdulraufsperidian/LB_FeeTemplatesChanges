@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Addition</fullName>
+        <default>false</default>
+        <label>Addition</label>
+    </customValue>
+    <customValue>
+        <fullName>Awnings</fullName>
+        <default>false</default>
+        <label>Awnings</label>
+    </customValue>
+    <customValue>
+        <fullName>Body Art Program</fullName>
+        <default>false</default>
+        <label>Body Art Program</label>
+    </customValue>
+    <customValue>
+        <fullName>Cannabis Program</fullName>
+        <default>false</default>
+        <label>Cannabis Program</label>
+    </customValue>
+    <customValue>
+        <fullName>Cell Site</fullName>
+        <default>false</default>
+        <label>Cell Site</label>
+    </customValue>
+    <customValue>
+        <fullName>Deferred Submittal</fullName>
+        <default>false</default>
+        <label>Deferred Submittal</label>
+    </customValue>
+    <customValue>
+        <fullName>Demolition</fullName>
+        <default>false</default>
+        <label>Demolition</label>
+    </customValue>
+    <customValue>
+        <fullName>Dock</fullName>
+        <default>false</default>
+        <label>Dock</label>
+    </customValue>
+    <customValue>
+        <fullName>Dock Construction</fullName>
+        <default>false</default>
+        <label>Dock Construction</label>
+    </customValue>
+    <customValue>
+        <fullName>Electrical</fullName>
+        <default>false</default>
+        <label>Electrical</label>
+    </customValue>
+    <customValue>
+        <fullName>Excavation</fullName>
+        <default>false</default>
+        <label>Excavation</label>
+    </customValue>
+    <customValue>
+        <fullName>Express Bin</fullName>
+        <default>false</default>
+        <label>Express Bin</label>
+    </customValue>
+    <customValue>
+        <fullName>Express Electrical</fullName>
+        <default>false</default>
+        <label>Express Electrical</label>
+    </customValue>
+    <customValue>
+        <fullName>Express Mechanical</fullName>
+        <default>false</default>
+        <label>Express Mechanical</label>
+    </customValue>
+    <customValue>
+        <fullName>Express Plumbing</fullName>
+        <default>false</default>
+        <label>Express Plumbing</label>
+    </customValue>
+    <customValue>
+        <fullName>Express Reroof</fullName>
+        <default>false</default>
+        <label>Express Reroof</label>
+    </customValue>
+    <customValue>
+        <fullName>Express Window Changeout</fullName>
+        <default>false</default>
+        <label>Express Window Changeout</label>
+    </customValue>
+    <customValue>
+        <fullName>Fee for Service</fullName>
+        <default>false</default>
+        <label>Fee for Service</label>
+    </customValue>
+    <customValue>
+        <fullName>Fence/Wall</fullName>
+        <default>false</default>
+        <label>Fence/Wall</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire</fullName>
+        <default>false</default>
+        <label>Fire</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Access</fullName>
+        <default>false</default>
+        <label>Fire Access</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Alarm</fullName>
+        <default>false</default>
+        <label>Fire Alarm</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Booth</fullName>
+        <default>false</default>
+        <label>Fire Booth</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Code Alternate Review &amp; Comment</fullName>
+        <default>false</default>
+        <label>Fire Code Alternate Review &amp; Comment</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire High Piled Combustible Storage</fullName>
+        <default>false</default>
+        <label>Fire High Piled Combustible Storage</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Hood Suppression System</fullName>
+        <default>false</default>
+        <label>Fire Hood Suppression System</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Line Underground</fullName>
+        <default>false</default>
+        <label>Fire Line Underground</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Miscellaneous</fullName>
+        <default>false</default>
+        <label>Fire Miscellaneous</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Pump</fullName>
+        <default>false</default>
+        <label>Fire Pump</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Smoke Control System Review and Inspection</fullName>
+        <default>false</default>
+        <label>Fire Smoke Control System Review and Inspection</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Sprinkler System</fullName>
+        <default>false</default>
+        <label>Fire Sprinkler System</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Suppression System</fullName>
+        <default>false</default>
+        <label>Fire Suppression System</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Tank</fullName>
+        <default>false</default>
+        <label>Fire Tank</label>
+    </customValue>
+    <customValue>
+        <fullName>Food Safety Program</fullName>
+        <default>false</default>
+        <label>Food Safety Program</label>
+    </customValue>
+    <customValue>
+        <fullName>Foundation Only</fullName>
+        <default>false</default>
+        <label>Foundation Only</label>
+    </customValue>
+    <customValue>
+        <fullName>Franchise Pipeline Construction</fullName>
+        <default>false</default>
+        <label>Franchise Pipeline Construction</label>
+    </customValue>
+    <customValue>
+        <fullName>Grading</fullName>
+        <default>false</default>
+        <label>Grading</label>
+    </customValue>
+    <customValue>
+        <fullName>Hospitals/Acute Care/Skilled Nursing Facilities (OSHPD 1 and 2)</fullName>
+        <default>false</default>
+        <label>Hospitals/Acute Care/Skilled Nursing Facilities (OSHPD 1 and 2)</label>
+    </customValue>
+    <customValue>
+        <fullName>Landscaping/MWELO</fullName>
+        <default>false</default>
+        <label>Landscaping/MWELO</label>
+    </customValue>
+    <customValue>
+        <fullName>Mechanical</fullName>
+        <default>false</default>
+        <label>Mechanical</label>
+    </customValue>
+    <customValue>
+        <fullName>Minor Improvement</fullName>
+        <default>false</default>
+        <label>Minor Improvement</label>
+    </customValue>
+    <customValue>
+        <fullName>Minor Occupancy</fullName>
+        <default>false</default>
+        <label>Minor Occupancy</label>
+    </customValue>
+    <customValue>
+        <fullName>Miscellaneous</fullName>
+        <default>false</default>
+        <label>Miscellaneous</label>
+    </customValue>
+    <customValue>
+        <fullName>Mobile Food Facility</fullName>
+        <default>false</default>
+        <label>Mobile Food Facility</label>
+    </customValue>
+    <customValue>
+        <fullName>Monitoring Well</fullName>
+        <default>false</default>
+        <label>Monitoring Well</label>
+    </customValue>
+    <customValue>
+        <fullName>New Construction</fullName>
+        <default>false</default>
+        <label>New Construction</label>
+    </customValue>
+    <customValue>
+        <fullName>Oil Well</fullName>
+        <default>false</default>
+        <label>Oil Well</label>
+    </customValue>
+    <customValue>
+        <fullName>Park</fullName>
+        <default>false</default>
+        <label>Park</label>
+    </customValue>
+    <customValue>
+        <fullName>Plumbing</fullName>
+        <default>false</default>
+        <label>Plumbing</label>
+    </customValue>
+    <customValue>
+        <fullName>Private Development Permit</fullName>
+        <default>false</default>
+        <label>Private Development Permit</label>
+    </customValue>
+    <customValue>
+        <fullName>Public Art or Object Installation/Construction</fullName>
+        <default>false</default>
+        <label>Public Art or Object Installation/Construction</label>
+    </customValue>
+    <customValue>
+        <fullName>Public School or School with Public Funding</fullName>
+        <default>false</default>
+        <label>Public School or School with Public Funding</label>
+    </customValue>
+    <customValue>
+        <fullName>Public Walkway Occupancy</fullName>
+        <default>false</default>
+        <label>Public Walkway Occupancy</label>
+    </customValue>
+    <customValue>
+        <fullName>Remodel Application</fullName>
+        <default>false</default>
+        <label>Remodel Application</label>
+    </customValue>
+    <customValue>
+        <fullName>Reroof</fullName>
+        <default>false</default>
+        <label>Reroof</label>
+    </customValue>
+    <customValue>
+        <fullName>Revision</fullName>
+        <default>false</default>
+        <label>Revision</label>
+    </customValue>
+    <customValue>
+        <fullName>ROW Occupancy</fullName>
+        <default>false</default>
+        <label>ROW Occupancy</label>
+    </customValue>
+    <customValue>
+        <fullName>ROW Occupancy with Excavation</fullName>
+        <default>false</default>
+        <label>ROW Occupancy with Excavation</label>
+    </customValue>
+    <customValue>
+        <fullName>Sandblast</fullName>
+        <default>false</default>
+        <label>Sandblast</label>
+    </customValue>
+    <customValue>
+        <fullName>Signs</fullName>
+        <default>false</default>
+        <label>Signs</label>
+    </customValue>
+    <customValue>
+        <fullName>Small Cell - Construction</fullName>
+        <default>false</default>
+        <label>Small Cell - Construction</label>
+    </customValue>
+    <customValue>
+        <fullName>Standpipe</fullName>
+        <default>false</default>
+        <label>Standpipe</label>
+    </customValue>
+    <customValue>
+        <fullName>Suppression</fullName>
+        <default>false</default>
+        <label>Suppression</label>
+    </customValue>
+    <customValue>
+        <fullName>Water Quality Program</fullName>
+        <default>false</default>
+        <label>Water Quality Program</label>
+    </customValue>
+    <customValue>
+        <fullName>Window Changeout</fullName>
+        <default>false</default>
+        <label>Window Changeout</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Special Systems</fullName>
+        <default>false</default>
+        <label>Fire Special Systems</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Special Equipments</fullName>
+        <default>false</default>
+        <label>Fire Special Equipments</label>
+    </customValue>
+    <customValue>
+        <fullName>Booth</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Booth</label>
+    </customValue>
+    <customValue>
+        <fullName>Water Heater Changeout</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Water Heater Changeout</label>
+    </customValue>
+    <customValue>
+        <fullName>Underground</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Underground</label>
+    </customValue>
+    <customValue>
+        <fullName>Temp Certificate of Occupancy</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Temp Certificate of Occupancy</label>
+    </customValue>
+    <customValue>
+        <fullName>Tanks</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Tanks</label>
+    </customValue>
+    <customValue>
+        <fullName>Sprinkler System</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Sprinkler System</label>
+    </customValue>
+    <customValue>
+        <fullName>Oil Permit and Inspection</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Oil Permit and Inspection</label>
+    </customValue>
+    <customValue>
+        <fullName>Misc</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Misc</label>
+    </customValue>
+    <customValue>
+        <fullName>Admin Citation</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Admin Citation</label>
+    </customValue>
+    <customValue>
+        <fullName>Hood Suppression System</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Hood Suppression System</label>
+    </customValue>
+    <customValue>
+        <fullName>Health</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Health</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Tanks</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Fire Tanks</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Suppression</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Fire Suppression</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire LineUnderground</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Fire LineUnderground</label>
+    </customValue>
+    <customValue>
+        <fullName>Fence / Wall</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Fence / Wall</label>
+    </customValue>
+    <customValue>
+        <fullName>Elect Panel/Subpanel Changeout</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Elect Panel/Subpanel Changeout</label>
+    </customValue>
+    <customValue>
+        <fullName>Deputy Inspector License</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Deputy Inspector License</label>
+    </customValue>
+    <customValue>
+        <fullName>Cellsite</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Cellsite</label>
+    </customValue>
+    <customValue>
+        <fullName>Building Reroof SFD and DUP</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Building Reroof SFD and DUP</label>
+    </customValue>
+    <masterLabel>Permit Types</masterLabel>
+    <sorted>true</sorted>
+</GlobalValueSet>

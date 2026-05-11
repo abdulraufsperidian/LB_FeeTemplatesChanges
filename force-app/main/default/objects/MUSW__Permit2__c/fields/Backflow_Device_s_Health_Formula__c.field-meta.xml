@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Backflow_Device_s_Health_Formula__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(OR(TEXT( Health_Permit_Details__r.Backflow_Device_s__c ) = &quot;Yes&quot;, NOT(ISBLANK(Health_Permit_Details__r.Spa__c)), NOT(ISBLANK(Health_Permit_Details__r.Pool_Work_Type__c ))) , &quot;Yes&quot;, &quot;No&quot;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Backflow Device(s) Health Formula</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

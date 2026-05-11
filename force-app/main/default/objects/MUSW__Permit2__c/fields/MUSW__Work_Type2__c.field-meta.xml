@@ -2,6 +2,7 @@
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>MUSW__Work_Type2__c</fullName>
     <deprecated>false</deprecated>
+    <inlineHelpText>Select the option that best describes the type of work.</inlineHelpText>
     <label>Work Type</label>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>

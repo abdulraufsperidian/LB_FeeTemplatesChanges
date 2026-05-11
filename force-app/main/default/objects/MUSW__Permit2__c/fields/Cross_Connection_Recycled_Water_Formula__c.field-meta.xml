@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cross_Connection_Recycled_Water_Formula__c</fullName>
+    <description>This field reflects the selection of Cross Connection/Recycled Water on Health Permit</description>
+    <externalId>false</externalId>
+    <formula>IF(
+    TEXT(Health_Permit_Details__r.Cross_Connection_Recycled_Water__c) = &quot;Yes&quot;,
+    &quot;Yes&quot;,
+    &quot;No&quot;
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Cross Connection/Recycled Water Formula</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

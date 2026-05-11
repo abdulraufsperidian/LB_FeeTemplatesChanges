@@ -3,7 +3,16 @@
     <fullName>Backflow_Device__c</fullName>
     <externalId>false</externalId>
     <formula>IF(
-    ISPICKVAL(Permit_Extension__r.Backflow_Device_s__c, &quot;Yes&quot;),
+    OR(
+        AND(
+            NOT(ISBLANK(Permit_Extension__c)),
+            ISPICKVAL(Permit_Extension__r.Backflow_Device_s__c, &quot;Yes&quot;)
+        ),
+        AND(
+            NOT(ISBLANK(Health_Permit_Details__c)),
+            ISPICKVAL(Health_Permit_Details__r.Backflow_Device_s__c, &quot;Yes&quot;)
+        )
+    ),
     &quot;Yes&quot;,
     &quot;No&quot;
 )</formula>

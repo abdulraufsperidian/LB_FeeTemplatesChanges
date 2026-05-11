@@ -219,6 +219,21 @@
         </values>
     </picklistValues>
     <picklistValues>
+        <picklist>Compliance_Method__c</picklist>
+        <values>
+            <fullName>Performance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prescriptive Commercial</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prescriptive Residential</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
         <picklist>Current_Use_Fire__c</picklist>
         <values>
             <fullName>Industrial</fullName>
@@ -457,6 +472,17 @@
         <values>
             <fullName>No</fullName>
             <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_Acreage_Greater_Than_1__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>true</default>
         </values>
         <values>
             <fullName>Yes</fullName>
@@ -1233,6 +1259,17 @@
         </values>
     </picklistValues>
     <picklistValues>
+        <picklist>New_Address_Notification_For_Submission__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
         <picklist>New_Address__c</picklist>
         <values>
             <fullName>No</fullName>
@@ -1493,6 +1530,17 @@
         </values>
     </picklistValues>
     <picklistValues>
+        <picklist>Proposed_Units_Greater_Than_Current_Unit__c</picklist>
+        <values>
+            <fullName>False</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>True</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
         <picklist>Related_to_school_mobile_food_hospital__c</picklist>
         <values>
             <fullName>No</fullName>
@@ -1556,6 +1604,10 @@
         </values>
         <values>
             <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tenant</fullName>
             <default>false</default>
         </values>
         <values>
@@ -1858,6 +1910,21 @@
         </values>
         <values>
             <fullName>Regular</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Who_are_you_acting_on_behalf_of__c</picklist>
+        <values>
+            <fullName>Contractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Property Owner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tenant</fullName>
             <default>false</default>
         </values>
     </picklistValues>

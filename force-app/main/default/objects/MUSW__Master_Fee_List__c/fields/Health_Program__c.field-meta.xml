@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Health_Program__c</fullName>
+    <label>Health Program</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Body Art Program</fullName>
+                <default>false</default>
+                <label>Body Art Program</label>
+            </value>
+            <value>
+                <fullName>Cannabis Program</fullName>
+                <default>false</default>
+                <label>Cannabis Program</label>
+            </value>
+            <value>
+                <fullName>Food Safety Program</fullName>
+                <default>false</default>
+                <label>Food Safety Program</label>
+            </value>
+            <value>
+                <fullName>Water Quality Program</fullName>
+                <default>false</default>
+                <label>Water Quality Program</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

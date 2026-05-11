@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mobile_Food_Facility_Formula__c</fullName>
+    <description>This formula reflects the selection of Mobile Food Facility of Health Permit.</description>
+    <externalId>false</externalId>
+    <formula>IF(
+    ISPICKVAL(Health_Permit_Details__r.Mobile_Food_Facility__c, &quot;Yes&quot;),
+    &quot;Yes&quot;,
+    &quot;No&quot;
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Mobile Food Facility Formula</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>
